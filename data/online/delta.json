@@ -1,66 +1,135 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T07:45:10.964Z",
-  "fromGeneratedAt": "2026-11-27T21:15:05.951Z",
-  "toGeneratedAt": "2026-11-28T07:45:10.964Z",
+  "generatedAt": "2026-11-28T19:59:21.692Z",
+  "fromGeneratedAt": "2026-11-28T07:45:10.964Z",
+  "toGeneratedAt": "2026-11-28T19:59:21.692Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 4,
+    "changedTools": 9,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 5,
-    "qualityChanges": 0
+    "versionChanges": 12,
+    "qualityChanges": 2
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
+      "tortoisegit",
+      "vim",
       "bat",
-      "pipx",
-      "rust_msvc",
-      "aws_cli"
+      "temurin_21",
+      "gradle",
+      "docker_desktop",
+      "aws_cli",
+      "redis",
+      "godot"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
+        "toolId": "tortoisegit",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "2.19.1.0",
+        "to": null
+      },
+      {
+        "toolId": "vim",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "9.2.1417",
+        "to": "9.2.1421"
+      },
+      {
+        "toolId": "vim",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "9.2.1409",
+        "to": "9.2.1420"
+      },
+      {
         "toolId": "bat",
-        "sourceId": "github",
-        "manager": "github",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "0.26.1",
         "to": "0.27.0"
       },
       {
-        "toolId": "pipx",
+        "toolId": "bat",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "1.19.1",
-        "to": "1.19.2"
+        "from": "0.26.1",
+        "to": "0.27.0"
       },
       {
-        "toolId": "rust_msvc",
+        "toolId": "bat",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "0.26.1",
+        "to": "0.27.0"
+      },
+      {
+        "toolId": "temurin_21",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "1.100.0",
-        "to": "1.100.1"
+        "from": "21.0.13.102",
+        "to": null
       },
       {
-        "toolId": "aws_cli",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "2.42.4",
-        "to": "2.42.5"
-      },
-      {
-        "toolId": "aws_cli",
+        "toolId": "gradle",
         "sourceId": "homebrew",
         "manager": "homebrew",
+        "from": "9.9.2",
+        "to": "9.9.3"
+      },
+      {
+        "toolId": "docker_desktop",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "4.99.0,245822",
+        "to": "4.100.1,247138"
+      },
+      {
+        "toolId": "aws_cli",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "2.42.4",
         "to": "2.42.5"
+      },
+      {
+        "toolId": "redis",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "8.10.3",
+        "to": "8.12.0"
+      },
+      {
+        "toolId": "godot",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "4.8.0-beta4",
+        "to": "4.8.0-rc1"
       }
     ],
-    "qualityChanges": []
+    "qualityChanges": [
+      {
+        "toolId": "tortoisegit",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": 100,
+        "to": 65
+      },
+      {
+        "toolId": "temurin_21",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": 100,
+        "to": 65
+      }
+    ]
   }
 }
