@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:33:11.252Z",
+  "generatedAt": "2026-11-30T08:15:52.897Z",
   "status": "partial",
   "tool": {
     "id": "github_cli",
@@ -28,11 +28,11 @@
       "docs": null
     },
     "descriptions": {
-      "short": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
-      "long": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
-      "source": "winget",
+      "short": "Command line wrapper for git that makes you better at GitHub.",
+      "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
+      "source": "choco",
       "homepage": "https://cli.github.com/",
-      "lastUpdatedAt": "2026-11-29T20:29:05.867Z"
+      "lastUpdatedAt": "2026-11-30T08:15:20.804Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -105,7 +105,7 @@
         "priority": 10,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-11-29T20:29:05.867Z",
+          "scannedAt": "2026-11-30T08:15:20.784Z",
           "errors": []
         },
         "package": {
@@ -131,7 +131,7 @@
           "long": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
           "source": "winget",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-11-29T20:29:05.867Z"
+          "lastUpdatedAt": "2026-11-30T08:15:20.784Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -564,7 +564,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-11-29T20:29:05.867Z",
+          "lastSuccessfulScanAt": "2026-11-30T08:15:20.784Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -611,7 +611,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-11-29T20:29:05.893Z",
+          "scannedAt": "2026-11-30T08:15:20.802Z",
           "errors": []
         },
         "package": {
@@ -639,7 +639,7 @@
           "long": "GitHub command-line tool",
           "source": "homebrew",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-11-29T20:29:05.893Z"
+          "lastUpdatedAt": "2026-11-30T08:15:20.802Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -750,7 +750,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-11-29T20:29:05.893Z",
+          "lastSuccessfulScanAt": "2026-11-30T08:15:20.802Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -796,7 +796,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-11-29T20:29:05.895Z",
+          "scannedAt": "2026-11-30T08:15:20.803Z",
           "errors": []
         },
         "package": {
@@ -824,7 +824,7 @@
           "long": "Official GitHub CLI",
           "source": "scoop",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-11-29T20:29:05.895Z"
+          "lastUpdatedAt": "2026-11-30T08:15:20.803Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -934,7 +934,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-11-29T20:29:05.895Z",
+          "lastSuccessfulScanAt": "2026-11-30T08:15:20.803Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -979,37 +979,38 @@
         "official": true,
         "priority": 30,
         "scan": {
-          "status": "partial",
-          "scannedAt": "2026-11-29T20:29:05.896Z",
-          "errors": [
-            "details: This operation was aborted",
-            "versions: This operation was aborted"
-          ]
+          "status": "ok",
+          "scannedAt": "2026-11-30T08:15:20.804Z",
+          "errors": []
         },
         "package": {
           "name": "GitHub CLI",
-          "publisher": null,
-          "author": null,
-          "description": null,
+          "publisher": "GitHub",
+          "author": "GitHub",
+          "description": "Command line wrapper for git that makes you better at GitHub.",
           "license": null,
-          "licenseUrl": null,
+          "licenseUrl": "https://github.com/cli/cli/blob/trunk/LICENSE",
           "tags": [
             "github",
-            "vcs"
+            "vcs",
+            "cli",
+            "git",
+            "scm",
+            "admin"
           ]
         },
         "links": {
           "homepage": "https://cli.github.com/",
-          "download": "https://cli.github.com/",
-          "releases": null,
+          "download": "https://community.chocolatey.org/api/v2/package/gh/2.106.0",
+          "releases": "## Security\n\nSeven security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.106.0` as soon as possible.\n\n1. The terminal escape-sequence check used by `gh repo read-file`, `gh api`, and other commands did not recognize C1 control characters, allowing untrusted output to reach a terminal without neutralization.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-45h6-2fh4-pr93 for more information.\n\n2. Verbose and API-debug HTTP logging could print untrusted terminal control characters from request and response data.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-4946-22jg-pg7m for more information.\n\n3. `gh codespace ports` could print untrusted terminal control characters from port labels.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-5v78-vjjq-j2fj for more information.\n\n4. `gh agent-task view --log` could print untrusted terminal control characters from tool-call names and arguments.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-3j6c-526c-w465 for more information.\n\n5. `gh skill update` could install a skill from a different repository that reused the installed skill's name.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-q2rq-2r2v-2jm5 for more information.\n\n6. `gh skill install` and `gh skill search` could print untrusted terminal control characters from remote skill text.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-mjfw-qpmw-c8p9 for more information.\n\n7. `gh codespace jupyter` could expose localhost cookies and local development services when connecting to a malicious Codespace.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-mrhx-xw2w-4289 for more information.\n\n## Improved authentication security on logout\n\n`gh auth logout` now revokes the selected account's GitHub CLI OAuth token before removing local credentials. Use `--no-revoke` to preserve the legacy local-only logout, leaving the token valid.\n\n`gh` now also removes saved HTTPS credentials for the host from Git credential helpers.\n\n## Make expiring tokens more reliable\n\nOn GitHub Enterprise Server before 3.23, requests for expiring credentials now fall back to a non-expiring token with a warning instead of failing with `invalid_scope`. This applies to `gh auth login`, `gh auth refresh`, and the `expiring_credentials` setting.\n\n## What's Changed\n\n### ✨ Features\n\n* Revoke GitHub CLI OAuth tokens during `gh auth logout` by @BagToad in [#15100](https://github.com/cli/cli/pull/15100)\n\n### 🐛 Fixes\n\n* fix(run view): preserve log output after lines longer than 64 KiB by @babakks in [#15065](https://github.com/cli/cli/pull/15065)\n* fix(auth): fall back to non-expiring tokens on GitHub Enterprise Server before 3.23 by @BagToad in [#15109](https://github.com/cli/cli/pull/15109)\n* fix(auth): clear saved HTTPS Git helper credentials during logout by @BagToad and @babakks in [#15152](https://github.com/cli/cli/pull/15152)\n* fix(auth): keep a valid credential refreshed by another process after refresh rejection by @babakks in [#15159](https://github.com/cli/cli/pull/15159)\n\n### 📚 Docs & Chores\n\n* Document that GitHub Event Streams may deliver events more than once by @babakks in [#15094](https://github.com/cli/cli/pull/15094)\n* Patch vulnerable `cli-exercise` runtime dependencies by @babakks in [#15068](https://github.com/cli/cli/pull/15068)\n* Add a bug readiness assessment skill by @tidy-dev in [#15149](https://github.com/cli/cli/pull/15149)\n\n### :dependabot: Dependencies\n\n* chore(deps): bump `charm.land/lipgloss/v2` from 2.1.0 to 2.1.1 by @dependabot in [#15095](https://github.com/cli/cli/pull/15095)\n* chore(deps): bump `actions/setup-go` from 7.0.0 to 7.1.0 by @dependabot in [#15117](https://github.com/cli/cli/pull/15117)\n* chore(deps): bump `github.com/klauspost/compress` from 1.20.4 to 1.20.5 by @dependabot in [#15140](https://github.com/cli/cli/pull/15140)\n* chore(deps): bump the `codeql-actions` group from 4.39.3 to 4.39.4 by @dependabot in [#15142](https://github.com/cli/cli/pull/15142)\n* chore(deps): bump `actions/create-github-app-token` from 3.3.0 to 3.4.0 by @dependabot in [#15143](https://github.com/cli/cli/pull/15143)\n* chore(deps): bump `charm.land/bubbles/v2` from 2.2.1 to 2.2.2 by @dependabot in [#15144](https://github.com/cli/cli/pull/15144)\n* chore(deps): bump `charm.land/bubbletea/v2` from 2.1.1 to 2.1.2 by @dependabot in [#15141](https://github.com/cli/cli/pull/15141)\n* chore(deps): bump `github.com/charmbracelet/x/ansi` from 0.11.9 to 0.11.10 by @dependabot in [#15145](https://github.com/cli/cli/pull/15145)\n* chore(deps): bump `github.com/gorilla/websocket` from 1.5.3 to 1.5.4-0.20240701034025-d67f41855da4 by @BagToad in [#15157](https://github.com/cli/cli/pull/15157)\n\n**Full Changelog**: https://github.com/cli/cli/compare/v2.105.0...v2.106.0",
           "docs": null
         },
         "descriptions": {
-          "short": null,
-          "long": null,
+          "short": "Command line wrapper for git that makes you better at GitHub.",
+          "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
           "source": "choco",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-11-29T20:29:05.896Z"
+          "lastUpdatedAt": "2026-11-30T08:15:20.804Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1023,7 +1024,11 @@
             "github",
             "vcs",
             "gh",
-            "choco"
+            "choco",
+            "cli",
+            "git",
+            "scm",
+            "admin"
           ],
           "relatedTools": []
         },
@@ -1032,18 +1037,319 @@
           "upgrade": [],
           "knownIssues": []
         },
-        "versions": [],
+        "versions": [
+          {
+            "version": "2.106.0",
+            "channel": "stable",
+            "latest": true,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.105.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.104.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.103.3",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.103.2",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.103.1",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.103.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.102.1",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.102.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.101.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.100.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.99.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.98.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.97.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.96.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.95.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.94.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.93.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.92.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.91.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.90.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.89.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.88.1",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.88.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.87.2",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.87.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.86.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.85.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.83.2",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.83.1",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          }
+        ],
         "downloads": [
           {
             "id": "default",
-            "version": null,
+            "version": "2.106.0",
             "platform": "windows",
             "architecture": null,
             "type": "chocolatey-package",
-            "url": "https://cli.github.com/",
-            "urlType": "package-manager",
-            "direct": false,
-            "sha256": null,
+            "url": "https://community.chocolatey.org/api/v2/package/gh/2.106.0",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": "KH+swZuYVmzMihrHncjlFyrjcjTFPtLhMfDYAtrfJ7wLIvoN51kj99vDaf1IAaIBqHkYB0JAVnsvpSdX/JhGsg==",
             "sizeBytes": null
           }
         ],
@@ -1112,11 +1418,11 @@
           }
         ],
         "quality": {
-          "confidence": "low",
-          "score": 40,
+          "confidence": "high",
+          "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": null,
-          "failureCount": 2,
+          "lastSuccessfulScanAt": "2026-11-30T08:15:20.804Z",
+          "failureCount": 0,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -1163,7 +1469,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-11-29T20:29:06.155Z",
+          "scannedAt": "2026-11-30T08:15:21.103Z",
           "errors": []
         },
         "package": {
@@ -1193,7 +1499,7 @@
           "long": "GitHub’s official command line tool",
           "source": "github",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-11-29T20:29:06.155Z"
+          "lastUpdatedAt": "2026-11-30T08:15:21.103Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -2488,7 +2794,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-11-29T20:29:06.155Z",
+          "lastSuccessfulScanAt": "2026-11-30T08:15:21.103Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
