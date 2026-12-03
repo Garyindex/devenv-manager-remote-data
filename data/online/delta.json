@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:21:12.890Z",
-  "fromGeneratedAt": "2026-12-01T01:58:42.461Z",
-  "toGeneratedAt": "2026-12-02T02:21:12.890Z",
+  "generatedAt": "2026-12-03T07:12:37.070Z",
+  "fromGeneratedAt": "2026-12-02T02:21:12.890Z",
+  "toGeneratedAt": "2026-12-03T07:12:37.070Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
@@ -10,58 +10,72 @@
     "changedTools": 16,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 37,
+    "versionChanges": 38,
     "qualityChanges": 0
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
-      "jetbrains_toolbox",
+      "vscode",
       "neovim",
       "vim",
       "oh_my_posh",
-      "node_lts",
-      "node_current",
-      "npm",
-      "pnpm",
+      "fd",
       "uv",
-      "tinygo",
+      "llvm",
+      "docker_desktop",
+      "terraform",
+      "pulumi",
       "aws_cli",
-      "azure_cli",
       "postman",
-      "mongodb_compass",
+      "android_platform_tools",
+      "wireshark",
       "supabase_cli",
-      "hugo"
+      "prisma_cli"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "jetbrains_toolbox",
+        "toolId": "vscode",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "3.9.2.0",
-        "to": "3.10.0.0"
+        "from": "1.148.0",
+        "to": "1.149.0"
       },
       {
-        "toolId": "neovim",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "0.12.6",
-        "to": "0.12.7"
-      },
-      {
-        "toolId": "neovim",
+        "toolId": "vscode",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "0.12.6",
-        "to": "0.12.7"
+        "from": "1.148.0",
+        "to": "1.149.0"
+      },
+      {
+        "toolId": "vscode",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "1.148.0",
+        "to": "1.149.0"
+      },
+      {
+        "toolId": "vscode",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "1.148.0",
+        "to": "1.149.0"
+      },
+      {
+        "toolId": "vscode",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "1.148.0",
+        "to": "1.149.0"
       },
       {
         "toolId": "neovim",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "0.12.6",
         "to": "0.12.7"
       },
@@ -69,232 +83,225 @@
         "toolId": "neovim",
         "sourceId": "github",
         "manager": "github",
-        "from": "nightly",
-        "to": "0.12.7"
+        "from": "0.12.7",
+        "to": "nightly"
       },
       {
         "toolId": "vim",
         "sourceId": "homebrew",
         "manager": "homebrew",
+        "from": "9.2.1439",
+        "to": "9.2.1456"
+      },
+      {
+        "toolId": "vim",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "9.2.1434",
-        "to": "9.2.1439"
+        "to": "9.2.1448"
       },
       {
         "toolId": "oh_my_posh",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "winget",
+        "manager": "winget",
         "from": "33.4.1",
         "to": "33.4.2"
       },
       {
         "toolId": "oh_my_posh",
-        "sourceId": "github",
-        "manager": "github",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "33.4.1",
         "to": "33.4.2"
       },
       {
-        "toolId": "node_lts",
+        "toolId": "fd",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "26.13.1",
-        "to": "26.14.0"
-      },
-      {
-        "toolId": "node_lts",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "26.13.1",
-        "to": "24.23.0"
-      },
-      {
-        "toolId": "node_current",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "26.13.1",
-        "to": "26.14.0"
-      },
-      {
-        "toolId": "node_current",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "24.23.0",
-        "to": "26.14.0"
-      },
-      {
-        "toolId": "npm",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "26.13.1",
-        "to": "26.14.0"
-      },
-      {
-        "toolId": "pnpm",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "12.23.0",
-        "to": "12.25.1"
-      },
-      {
-        "toolId": "pnpm",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "12.23.0",
-        "to": "12.25.1"
-      },
-      {
-        "toolId": "pnpm",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "12.25.1",
-        "to": "12.26.0"
-      },
-      {
-        "toolId": "pnpm",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "12.23.0",
-        "to": "12.25.1"
+        "from": "10.5.0",
+        "to": "10.5.2"
       },
       {
         "toolId": "uv",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "0.13.10",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.13.11",
         "to": "0.13.12"
       },
       {
         "toolId": "uv",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "0.13.10",
-        "to": "0.13.11"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "0.13.10",
         "to": "0.13.12"
       },
       {
-        "toolId": "uv",
+        "toolId": "llvm",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "23.1.6",
+        "to": "23.1.7"
+      },
+      {
+        "toolId": "llvm",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "23.1.6",
+        "to": "23.1.7"
+      },
+      {
+        "toolId": "llvm",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "23.1.6",
+        "to": "23.1.7"
+      },
+      {
+        "toolId": "docker_desktop",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "4.100.1",
+        "to": "4.101.0"
+      },
+      {
+        "toolId": "terraform",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "1.17.2",
+        "to": "1.17.3"
+      },
+      {
+        "toolId": "terraform",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "1.17.2",
+        "to": "1.17.3"
+      },
+      {
+        "toolId": "terraform",
         "sourceId": "github",
         "manager": "github",
-        "from": "0.13.10",
-        "to": "0.13.12"
+        "from": "1.17.2",
+        "to": "1.17.3"
       },
       {
-        "toolId": "tinygo",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "0.44.0",
-        "to": "0.45.0"
-      },
-      {
-        "toolId": "tinygo",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "0.44.0",
-        "to": "0.45.0"
-      },
-      {
-        "toolId": "aws_cli",
+        "toolId": "pulumi",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "2.42.7",
-        "to": "2.43.1"
+        "from": "3.278.0",
+        "to": "3.279.0"
+      },
+      {
+        "toolId": "pulumi",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "3.278.0",
+        "to": "3.279.0"
+      },
+      {
+        "toolId": "pulumi",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "3.278.0",
+        "to": "3.279.0"
+      },
+      {
+        "toolId": "pulumi",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "3.278.0",
+        "to": "3.279.0"
+      },
+      {
+        "toolId": "pulumi",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "3.278.0",
+        "to": "3.279.0"
       },
       {
         "toolId": "aws_cli",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "2.42.7",
-        "to": "2.43.1"
+        "from": "2.43.1",
+        "to": "2.43.2"
       },
       {
         "toolId": "aws_cli",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "2.42.7",
-        "to": "2.43.1"
+        "from": "2.43.1",
+        "to": "2.43.2"
       },
       {
         "toolId": "aws_cli",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "2.42.7",
-        "to": "2.43.1"
-      },
-      {
-        "toolId": "azure_cli",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "2.93.0",
-        "to": "2.94.0"
-      },
-      {
-        "toolId": "azure_cli",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2.93.0",
-        "to": "2.94.0"
+        "from": "2.43.1",
+        "to": "2.43.2"
       },
       {
         "toolId": "postman",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "12.39.1",
-        "to": "12.39.2"
+        "from": "12.39.2",
+        "to": "12.39.4"
       },
       {
         "toolId": "postman",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "12.39.1",
-        "to": "12.39.2"
+        "from": "12.39.2",
+        "to": "12.39.4"
       },
       {
         "toolId": "postman",
         "sourceId": "scoop",
         "manager": "scoop",
+        "from": "12.39.2",
+        "to": "12.39.4"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "12.39.1",
-        "to": "12.39.2"
+        "to": "12.39.5"
       },
       {
-        "toolId": "mongodb_compass",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "1.53.3.0",
-        "to": "1.53.4.0"
-      },
-      {
-        "toolId": "supabase_cli",
+        "toolId": "android_platform_tools",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "3.4.0",
-        "to": "3.5.0"
+        "from": "37.0.1",
+        "to": "37.0.3"
       },
       {
-        "toolId": "supabase_cli",
+        "toolId": "wireshark",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "4.6.10",
+        "to": "5.0.0"
+      },
+      {
+        "toolId": "wireshark",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "3.4.0",
-        "to": "3.5.0"
+        "from": "4.6.10",
+        "to": "5.0.0"
       },
       {
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.67",
-        "to": "4.0.0-next.73"
+        "from": "4.0.0-next.73",
+        "to": "4.0.0-next.82"
       },
       {
-        "toolId": "hugo",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "0.170.1",
-        "to": "0.171.0"
+        "toolId": "prisma_cli",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "8.0.0-rc.25",
+        "to": "8.0.0-rc.28"
       }
     ],
     "qualityChanges": []
