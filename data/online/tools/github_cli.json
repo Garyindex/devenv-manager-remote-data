@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:55:00.923Z",
+  "generatedAt": "2026-12-04T20:48:29.096Z",
   "status": "partial",
   "tool": {
     "id": "github_cli",
@@ -32,7 +32,7 @@
       "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
       "source": "choco",
       "homepage": "https://cli.github.com/",
-      "lastUpdatedAt": "2026-12-04T07:54:03.090Z"
+      "lastUpdatedAt": "2026-12-04T20:47:30.840Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -105,7 +105,7 @@
         "priority": 10,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-04T07:54:03.067Z",
+          "scannedAt": "2026-12-04T20:47:30.811Z",
           "errors": []
         },
         "package": {
@@ -131,7 +131,7 @@
           "long": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
           "source": "winget",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-04T07:54:03.067Z"
+          "lastUpdatedAt": "2026-12-04T20:47:30.811Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -564,7 +564,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-04T07:54:03.067Z",
+          "lastSuccessfulScanAt": "2026-12-04T20:47:30.811Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -611,7 +611,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-04T07:54:03.087Z",
+          "scannedAt": "2026-12-04T20:47:30.837Z",
           "errors": []
         },
         "package": {
@@ -639,7 +639,7 @@
           "long": "GitHub command-line tool",
           "source": "homebrew",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-04T07:54:03.087Z"
+          "lastUpdatedAt": "2026-12-04T20:47:30.837Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -750,7 +750,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-04T07:54:03.087Z",
+          "lastSuccessfulScanAt": "2026-12-04T20:47:30.837Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -796,7 +796,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-04T07:54:03.089Z",
+          "scannedAt": "2026-12-04T20:47:30.839Z",
           "errors": []
         },
         "package": {
@@ -824,7 +824,7 @@
           "long": "Official GitHub CLI",
           "source": "scoop",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-12-04T07:54:03.089Z"
+          "lastUpdatedAt": "2026-12-04T20:47:30.839Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -934,7 +934,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-04T07:54:03.089Z",
+          "lastSuccessfulScanAt": "2026-12-04T20:47:30.839Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -980,7 +980,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-04T07:54:03.090Z",
+          "scannedAt": "2026-12-04T20:47:30.840Z",
           "errors": []
         },
         "package": {
@@ -1001,8 +1001,8 @@
         },
         "links": {
           "homepage": "https://cli.github.com/",
-          "download": "https://community.chocolatey.org/api/v2/package/gh/2.106.0",
-          "releases": "## Security\n\nSeven security vulnerabilities have been identified and fixed in this release. Users are advised to update `gh` to version `v2.106.0` as soon as possible.\n\n1. The terminal escape-sequence check used by `gh repo read-file`, `gh api`, and other commands did not recognize C1 control characters, allowing untrusted output to reach a terminal without neutralization.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-45h6-2fh4-pr93 for more information.\n\n2. Verbose and API-debug HTTP logging could print untrusted terminal control characters from request and response data.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-4946-22jg-pg7m for more information.\n\n3. `gh codespace ports` could print untrusted terminal control characters from port labels.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-5v78-vjjq-j2fj for more information.\n\n4. `gh agent-task view --log` could print untrusted terminal control characters from tool-call names and arguments.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-3j6c-526c-w465 for more information.\n\n5. `gh skill update` could install a skill from a different repository that reused the installed skill's name.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-q2rq-2r2v-2jm5 for more information.\n\n6. `gh skill install` and `gh skill search` could print untrusted terminal control characters from remote skill text.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-mjfw-qpmw-c8p9 for more information.\n\n7. `gh codespace jupyter` could expose localhost cookies and local development services when connecting to a malicious Codespace.\n\nSee https://github.com/cli/cli/security/advisories/GHSA-mrhx-xw2w-4289 for more information.\n\n## Improved authentication security on logout\n\n`gh auth logout` now revokes the selected account's GitHub CLI OAuth token before removing local credentials. Use `--no-revoke` to preserve the legacy local-only logout, leaving the token valid.\n\n`gh` now also removes saved HTTPS credentials for the host from Git credential helpers.\n\n## Make expiring tokens more reliable\n\nOn GitHub Enterprise Server before 3.23, requests for expiring credentials now fall back to a non-expiring token with a warning instead of failing with `invalid_scope`. This applies to `gh auth login`, `gh auth refresh`, and the `expiring_credentials` setting.\n\n## What's Changed\n\n### ✨ Features\n\n* Revoke GitHub CLI OAuth tokens during `gh auth logout` by @BagToad in [#15100](https://github.com/cli/cli/pull/15100)\n\n### 🐛 Fixes\n\n* fix(run view): preserve log output after lines longer than 64 KiB by @babakks in [#15065](https://github.com/cli/cli/pull/15065)\n* fix(auth): fall back to non-expiring tokens on GitHub Enterprise Server before 3.23 by @BagToad in [#15109](https://github.com/cli/cli/pull/15109)\n* fix(auth): clear saved HTTPS Git helper credentials during logout by @BagToad and @babakks in [#15152](https://github.com/cli/cli/pull/15152)\n* fix(auth): keep a valid credential refreshed by another process after refresh rejection by @babakks in [#15159](https://github.com/cli/cli/pull/15159)\n\n### 📚 Docs & Chores\n\n* Document that GitHub Event Streams may deliver events more than once by @babakks in [#15094](https://github.com/cli/cli/pull/15094)\n* Patch vulnerable `cli-exercise` runtime dependencies by @babakks in [#15068](https://github.com/cli/cli/pull/15068)\n* Add a bug readiness assessment skill by @tidy-dev in [#15149](https://github.com/cli/cli/pull/15149)\n\n### :dependabot: Dependencies\n\n* chore(deps): bump `charm.land/lipgloss/v2` from 2.1.0 to 2.1.1 by @dependabot in [#15095](https://github.com/cli/cli/pull/15095)\n* chore(deps): bump `actions/setup-go` from 7.0.0 to 7.1.0 by @dependabot in [#15117](https://github.com/cli/cli/pull/15117)\n* chore(deps): bump `github.com/klauspost/compress` from 1.20.4 to 1.20.5 by @dependabot in [#15140](https://github.com/cli/cli/pull/15140)\n* chore(deps): bump the `codeql-actions` group from 4.39.3 to 4.39.4 by @dependabot in [#15142](https://github.com/cli/cli/pull/15142)\n* chore(deps): bump `actions/create-github-app-token` from 3.3.0 to 3.4.0 by @dependabot in [#15143](https://github.com/cli/cli/pull/15143)\n* chore(deps): bump `charm.land/bubbles/v2` from 2.2.1 to 2.2.2 by @dependabot in [#15144](https://github.com/cli/cli/pull/15144)\n* chore(deps): bump `charm.land/bubbletea/v2` from 2.1.1 to 2.1.2 by @dependabot in [#15141](https://github.com/cli/cli/pull/15141)\n* chore(deps): bump `github.com/charmbracelet/x/ansi` from 0.11.9 to 0.11.10 by @dependabot in [#15145](https://github.com/cli/cli/pull/15145)\n* chore(deps): bump `github.com/gorilla/websocket` from 1.5.3 to 1.5.4-0.20240701034025-d67f41855da4 by @BagToad in [#15157](https://github.com/cli/cli/pull/15157)\n\n**Full Changelog**: https://github.com/cli/cli/compare/v2.105.0...v2.106.0",
+          "download": "https://community.chocolatey.org/api/v2/package/gh/2.106.1",
+          "releases": "## What's Changed\n\n### ✨ Features\n\n* Add WordPress Studio support to `gh skill` by @BagToad in [#15175](https://github.com/cli/cli/pull/15175)\n* Show `gh event listen` hints only when Event Subscriptions are enabled by @babakks in [#15223](https://github.com/cli/cli/pull/15223)\n\n### 🐛 Fixes\n\n* fix(auth): report credential storage failures during token refresh by @babakks in [#15178](https://github.com/cli/cli/pull/15178)\n* fix(event): link Event Streams preview documentation when access is denied by @babakks and @BagToad in [#15206](https://github.com/cli/cli/pull/15206)\n* fix(auth): warn when an expiring token cannot be refreshed by @babakks in [#15213](https://github.com/cli/cli/pull/15213)\n\n### 📚 Docs & Chores\n\n* Skip the control-character filename test on Windows by @babakks in [#15172](https://github.com/cli/cli/pull/15172)\n\n### :dependabot: Dependencies\n\n* chore(deps): bump `github.com/sigstore/sigstore-go` from 1.4.0 to 1.4.1 by @dependabot in [#15173](https://github.com/cli/cli/pull/15173)\n* chore(deps): bump `github.com/charmbracelet/x/ansi` from 0.11.10 to 0.12.0 by @dependabot in [#15196](https://github.com/cli/cli/pull/15196)\n* chore(deps): bump `cross-spawn` from 7.0.6 to 7.1.2 in `evals` by @dependabot in [#15203](https://github.com/cli/cli/pull/15203)\n* chore(deps): bump the `codeql-actions` group from 4.39.4 to 4.39.5 by @dependabot in [#15194](https://github.com/cli/cli/pull/15194)\n* chore(deps): bump `charm.land/bubbletea/v2` from 2.1.2 to 2.2.0 by @dependabot in [#15193](https://github.com/cli/cli/pull/15193)\n* chore(deps): bump `github.com/theupdateframework/go-tuf/v2` from 2.4.2 to 2.6.0 by @dependabot in [#15205](https://github.com/cli/cli/pull/15205)\n\n**Full Changelog**: https://github.com/cli/cli/compare/v2.106.0...v2.106.1",
           "docs": null
         },
         "descriptions": {
@@ -1010,7 +1010,7 @@
           "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
           "source": "choco",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-04T07:54:03.090Z"
+          "lastUpdatedAt": "2026-12-04T20:47:30.840Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1039,9 +1039,19 @@
         },
         "versions": [
           {
-            "version": "2.106.0",
+            "version": "2.106.1",
             "channel": "stable",
             "latest": true,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "2.106.0",
+            "channel": "stable",
+            "latest": false,
             "prerelease": false,
             "lts": null,
             "releaseDate": null,
@@ -1327,29 +1337,19 @@
             "releaseDate": null,
             "eolDate": null,
             "changelogUrl": null
-          },
-          {
-            "version": "2.83.1",
-            "channel": "stable",
-            "latest": false,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": null,
-            "eolDate": null,
-            "changelogUrl": null
           }
         ],
         "downloads": [
           {
             "id": "default",
-            "version": "2.106.0",
+            "version": "2.106.1",
             "platform": "windows",
             "architecture": null,
             "type": "chocolatey-package",
-            "url": "https://community.chocolatey.org/api/v2/package/gh/2.106.0",
+            "url": "https://community.chocolatey.org/api/v2/package/gh/2.106.1",
             "urlType": "direct-installer",
             "direct": true,
-            "sha256": "KH+swZuYVmzMihrHncjlFyrjcjTFPtLhMfDYAtrfJ7wLIvoN51kj99vDaf1IAaIBqHkYB0JAVnsvpSdX/JhGsg==",
+            "sha256": "MGifOogj/f8Sd9M7tOcZJPHUuDUQcd/0Qh4dxVaaAfzLcVMF4q0Uu6qX2v+S6ABGAE0FJXRdEeHf7+ACg/uyqQ==",
             "sizeBytes": null
           }
         ],
@@ -1421,7 +1421,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-04T07:54:03.090Z",
+          "lastSuccessfulScanAt": "2026-12-04T20:47:30.840Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -1469,7 +1469,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-04T07:54:03.350Z",
+          "scannedAt": "2026-12-04T20:47:31.279Z",
           "errors": []
         },
         "package": {
@@ -1499,7 +1499,7 @@
           "long": "GitHub’s official command line tool",
           "source": "github",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-12-04T07:54:03.350Z"
+          "lastUpdatedAt": "2026-12-04T20:47:31.279Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -2794,7 +2794,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-04T07:54:03.350Z",
+          "lastSuccessfulScanAt": "2026-12-04T20:47:31.279Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
