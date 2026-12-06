@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:28:32.840Z",
+  "generatedAt": "2026-12-06T20:29:20.060Z",
   "status": "partial",
   "tool": {
     "id": "temurin_17",
@@ -28,7 +28,7 @@
       "long": "Temurin The Temurin17 package uses OpenJDK HotSpot VM from Temurin using the msi file format. Using a msi file provides a rich source of installation options : The following Features must be listed after /ADDLOCAL= using a comma after each feature. | Feature | Description | |----|----| | FeatureMain &nbsp; | &nbsp; Core Temurin installation (DEFAULT) | | FeatureEnvironment &nbsp; | &nbsp; Update the PATH environment variable (DEFAULT) | | FeatureJarFileRunWith &nbsp; | &nbsp; Associate .jar files with Java applications (DEFAULT) | | FeatureJavaHome &nbsp; | &nbsp; Update the JAVA HOME environment variable | | FeatureIcedTeaWeb &nbsp; | &nbsp; Install IcedTea-Web | | FeatureJNLPFileRunWith &nbsp; | &nbsp; Associate .jnlp files with IcedTea-web (Temurin 8 only) | | FeatureOracleJavaSoft &nbsp; | &nbsp; Updates registry keys HKLM\\SOFTWARE\\JavaSoft\\ (Temurin 8 only) | Note: FeatureOracleJavaSoft can be used to prevent Oracle Java launching from PATH when Temurin is uninstalled. Reinstall Oracle Java if you need to restore the Oracle registry keys. Optional parameters can be used that group some of the features together: | Parameter | Features | |----|----| | &nbsp; INSTALLLEVEL=1 &n...",
       "source": "choco",
       "homepage": "https://adoptium.net/",
-      "lastUpdatedAt": "2026-12-06T07:28:04.446Z"
+      "lastUpdatedAt": "2026-12-06T20:28:50.464Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -108,31 +108,33 @@
         "official": true,
         "priority": 10,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-06T07:28:03.936Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-06T20:28:50.209Z",
+          "errors": [
+            "details: winget exited with 2316632065"
+          ]
         },
         "package": {
           "name": "Eclipse Temurin JDK 17",
-          "publisher": "Eclipse Adoptium",
-          "author": "Eclipse Foundation",
-          "description": "Eclipse Temurin JDK is the open source Java SE build based upon OpenJDK.",
-          "license": "GPL-2.0 with Classpath Exception",
-          "licenseUrl": "https://github.com/adoptium/jdk/blob/HEAD/LICENSE",
+          "publisher": null,
+          "author": null,
+          "description": null,
+          "license": null,
+          "licenseUrl": null,
           "tags": []
         },
         "links": {
           "homepage": "https://adoptium.net/",
-          "download": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1+2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.msi",
-          "releases": "https://github.com/adoptium/temurin17-binaries/releases/tag/jdk-17.0.21.1+2",
+          "download": "https://adoptium.net/",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
-          "short": "Eclipse Temurin JDK is the open source Java SE build based upon OpenJDK.",
-          "long": "Eclipse Temurin JDK is the open source Java SE build based upon OpenJDK.",
+          "short": null,
+          "long": null,
           "source": "winget",
           "homepage": "https://adoptium.net/",
-          "lastUpdatedAt": "2026-12-06T07:28:03.936Z"
+          "lastUpdatedAt": "2026-12-06T20:28:50.209Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -420,11 +422,11 @@
             "version": "17.0.21.102",
             "platform": "windows",
             "architecture": null,
-            "type": "wix",
-            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1+2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.msi",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": "28ef9ba7e252c9b16534694a070e0810fdcc7cdb26b72e7b1663c42f6453d45d",
+            "type": "package-manager",
+            "url": "https://adoptium.net/",
+            "urlType": "download-page",
+            "direct": false,
+            "sha256": null,
             "sizeBytes": null
           }
         ],
@@ -519,11 +521,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "medium",
+          "score": 65,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-06T07:28:03.936Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 1,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -579,7 +581,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-06T07:28:04.365Z",
+          "scannedAt": "2026-12-06T20:28:50.365Z",
           "errors": []
         },
         "package": {
@@ -605,7 +607,7 @@
           "long": "JDK from the Eclipse Foundation (Adoptium)",
           "source": "homebrew",
           "homepage": "https://adoptium.net/",
-          "lastUpdatedAt": "2026-12-06T07:28:04.365Z"
+          "lastUpdatedAt": "2026-12-06T20:28:50.365Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -713,7 +715,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-06T07:28:04.365Z",
+          "lastSuccessfulScanAt": "2026-12-06T20:28:50.365Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -770,7 +772,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-06T07:28:04.389Z",
+          "scannedAt": "2026-12-06T20:28:50.424Z",
           "errors": []
         },
         "package": {
@@ -796,7 +798,7 @@
           "long": "Eclipse Temurin is a runtime provided by Eclipse Adoptium for general use across the Java ecosystem",
           "source": "scoop",
           "homepage": "https://adoptium.net",
-          "lastUpdatedAt": "2026-12-06T07:28:04.389Z"
+          "lastUpdatedAt": "2026-12-06T20:28:50.424Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -903,7 +905,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-06T07:28:04.389Z",
+          "lastSuccessfulScanAt": "2026-12-06T20:28:50.424Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -960,7 +962,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-06T07:28:04.446Z",
+          "scannedAt": "2026-12-06T20:28:50.464Z",
           "errors": []
         },
         "package": {
@@ -987,7 +989,7 @@
           "long": "Temurin The Temurin17 package uses OpenJDK HotSpot VM from Temurin using the msi file format. Using a msi file provides a rich source of installation options : The following Features must be listed after /ADDLOCAL= using a comma after each feature. | Feature | Description | |----|----| | FeatureMain &nbsp; | &nbsp; Core Temurin installation (DEFAULT) | | FeatureEnvironment &nbsp; | &nbsp; Update the PATH environment variable (DEFAULT) | | FeatureJarFileRunWith &nbsp; | &nbsp; Associate .jar files with Java applications (DEFAULT) | | FeatureJavaHome &nbsp; | &nbsp; Update the JAVA HOME environment variable | | FeatureIcedTeaWeb &nbsp; | &nbsp; Install IcedTea-Web | | FeatureJNLPFileRunWith &nbsp; | &nbsp; Associate .jnlp files with IcedTea-web (Temurin 8 only) | | FeatureOracleJavaSoft &nbsp; | &nbsp; Updates registry keys HKLM\\SOFTWARE\\JavaSoft\\ (Temurin 8 only) | Note: FeatureOracleJavaSoft can be used to prevent Oracle Java launching from PATH when Temurin is uninstalled. Reinstall Oracle Java if you need to restore the Oracle registry keys. Optional parameters can be used that group some of the features together: | Parameter | Features | |----|----| | &nbsp; INSTALLLEVEL=1 &n...",
           "source": "choco",
           "homepage": "https://adoptium.net/",
-          "lastUpdatedAt": "2026-12-06T07:28:04.446Z"
+          "lastUpdatedAt": "2026-12-06T20:28:50.464Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1313,7 +1315,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-06T07:28:04.446Z",
+          "lastSuccessfulScanAt": "2026-12-06T20:28:50.464Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
