@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:04:12.864Z",
-  "fromGeneratedAt": "2026-12-06T20:29:20.060Z",
-  "toGeneratedAt": "2026-12-07T08:04:12.864Z",
+  "generatedAt": "2026-12-08T01:58:31.163Z",
+  "fromGeneratedAt": "2026-12-07T08:04:12.864Z",
+  "toGeneratedAt": "2026-12-08T01:58:31.163Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 7,
+    "changedTools": 13,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 10,
-    "qualityChanges": 2
+    "versionChanges": 21,
+    "qualityChanges": 1
   },
   "changes": {
     "addedTools": [],
@@ -19,11 +19,17 @@
     "changedTools": [
       "notepad_plus_plus",
       "vim",
-      "temurin_17",
-      "helm",
+      "pnpm",
+      "pipx",
+      "docker_desktop",
+      "aws_cli",
+      "azure_cli",
       "postman",
+      "android_studio",
+      "netlify_cli",
+      "stripe_cli",
       "supabase_cli",
-      "godot"
+      "hugo"
     ],
     "addedSources": [],
     "removedSources": [],
@@ -32,83 +38,153 @@
         "toolId": "notepad_plus_plus",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "8.9.9.1",
-        "to": null
+        "from": null,
+        "to": "8.9.9.1"
       },
       {
         "toolId": "vim",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "9.2.1470",
-        "to": "9.2.1477"
-      },
-      {
-        "toolId": "vim",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "9.2.1434",
+        "from": "9.2.1477",
         "to": "9.2.1479"
       },
       {
-        "toolId": "helm",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "4.3.2",
-        "to": "4.3.3"
-      },
-      {
-        "toolId": "helm",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "4.3.2",
-        "to": "4.3.3"
-      },
-      {
-        "toolId": "helm",
+        "toolId": "pnpm",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "4.3.2",
-        "to": "4.3.3"
+        "from": "12.27.0",
+        "to": "12.28.0"
       },
       {
-        "toolId": "helm",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "4.3.2",
-        "to": "4.3.3"
+        "toolId": "pipx",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "1.19.2",
+        "to": "1.19.3"
+      },
+      {
+        "toolId": "docker_desktop",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "4.101.0",
+        "to": "4.102.0"
+      },
+      {
+        "toolId": "aws_cli",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "2.43.3",
+        "to": "2.43.4"
+      },
+      {
+        "toolId": "aws_cli",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "2.43.3",
+        "to": "2.43.4"
+      },
+      {
+        "toolId": "azure_cli",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "2.94.0",
+        "to": "2.94.1"
       },
       {
         "toolId": "postman",
-        "sourceId": "winget",
-        "manager": "winget",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "12.39.6",
         "to": "12.40.0"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "12.39.6",
+        "to": "12.40.0"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "12.39.6",
+        "to": "12.40.0"
+      },
+      {
+        "toolId": "android_studio",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "2026.2.2.11",
+        "to": "2026.2.3.6"
+      },
+      {
+        "toolId": "netlify_cli",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "27.23.0",
+        "to": "27.23.1"
+      },
+      {
+        "toolId": "stripe_cli",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "1.56.0",
+        "to": "1.56.1"
+      },
+      {
+        "toolId": "stripe_cli",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "1.56.0",
+        "to": "1.56.1"
+      },
+      {
+        "toolId": "stripe_cli",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "1.56.0",
+        "to": "1.56.1"
       },
       {
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.92",
-        "to": "4.0.0-next.93"
+        "from": "4.0.0-next.93",
+        "to": "4.0.0-next.99"
       },
       {
-        "toolId": "godot",
+        "toolId": "hugo",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.171.1",
+        "to": "0.171.2"
+      },
+      {
+        "toolId": "hugo",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "0.171.1",
+        "to": "0.171.2"
+      },
+      {
+        "toolId": "hugo",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "4.8.0-rc1",
-        "to": "4.8.0-rc2"
+        "from": "0.171.1",
+        "to": "0.171.2"
+      },
+      {
+        "toolId": "hugo",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "0.171.1",
+        "to": "0.171.2"
       }
     ],
     "qualityChanges": [
       {
         "toolId": "notepad_plus_plus",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": 100,
-        "to": 65
-      },
-      {
-        "toolId": "temurin_17",
         "sourceId": "winget",
         "manager": "winget",
         "from": 65,
