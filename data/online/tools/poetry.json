@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:58:31.163Z",
+  "generatedAt": "2026-12-08T18:19:46.469Z",
   "status": "partial",
   "tool": {
     "id": "poetry",
@@ -29,7 +29,7 @@
       "long": "Python packaging and dependency management made easy",
       "source": "github",
       "homepage": "https://python-poetry.org",
-      "lastUpdatedAt": "2026-12-08T01:57:47.335Z"
+      "lastUpdatedAt": "2026-12-08T18:19:17.637Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -97,7 +97,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-08T01:57:47.284Z",
+          "scannedAt": "2026-12-08T18:19:17.589Z",
           "errors": []
         },
         "package": {
@@ -123,7 +123,7 @@
           "long": "Python package management tool",
           "source": "homebrew",
           "homepage": "https://python-poetry.org/",
-          "lastUpdatedAt": "2026-12-08T01:57:47.284Z"
+          "lastUpdatedAt": "2026-12-08T18:19:17.589Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -229,7 +229,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-08T01:57:47.284Z",
+          "lastSuccessfulScanAt": "2026-12-08T18:19:17.589Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -275,7 +275,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-08T01:57:47.301Z",
+          "scannedAt": "2026-12-08T18:19:17.631Z",
           "errors": []
         },
         "package": {
@@ -301,7 +301,7 @@
           "long": "Dependency Management for Python",
           "source": "scoop",
           "homepage": "https://python-poetry.org/",
-          "lastUpdatedAt": "2026-12-08T01:57:47.301Z"
+          "lastUpdatedAt": "2026-12-08T18:19:17.631Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -322,7 +322,7 @@
         },
         "versions": [
           {
-            "version": "2.5.2",
+            "version": "2.5.3",
             "channel": "stable",
             "latest": true,
             "prerelease": false,
@@ -335,7 +335,7 @@
         "downloads": [
           {
             "id": "default",
-            "version": "2.5.2",
+            "version": "2.5.3",
             "platform": "windows",
             "architecture": null,
             "type": "scoop-manifest",
@@ -406,7 +406,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-08T01:57:47.301Z",
+          "lastSuccessfulScanAt": "2026-12-08T18:19:17.631Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -454,7 +454,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-08T01:57:47.335Z",
+          "scannedAt": "2026-12-08T18:19:17.637Z",
           "errors": []
         },
         "package": {
@@ -483,7 +483,7 @@
           "long": "Python packaging and dependency management made easy",
           "source": "github",
           "homepage": "https://python-poetry.org",
-          "lastUpdatedAt": "2026-12-08T01:57:47.335Z"
+          "lastUpdatedAt": "2026-12-08T18:19:17.637Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -507,9 +507,19 @@
         },
         "versions": [
           {
-            "version": "2.5.2",
+            "version": "2.5.3",
             "channel": "stable",
             "latest": true,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": "2026-12-08T16:25:18Z",
+            "eolDate": null,
+            "changelogUrl": "https://github.com/python-poetry/poetry/releases/tag/2.5.3"
+          },
+          {
+            "version": "2.5.2",
+            "channel": "stable",
+            "latest": false,
             "prerelease": false,
             "lts": null,
             "releaseDate": "2026-11-21T09:36:29Z",
@@ -795,19 +805,33 @@
             "releaseDate": "2023-11-03T14:24:51Z",
             "eolDate": null,
             "changelogUrl": "https://github.com/python-poetry/poetry/releases/tag/1.7.0"
-          },
-          {
-            "version": "1.6.1",
-            "channel": "stable",
-            "latest": false,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": "2023-08-21T17:53:17Z",
-            "eolDate": null,
-            "changelogUrl": "https://github.com/python-poetry/poetry/releases/tag/1.6.1"
           }
         ],
         "downloads": [
+          {
+            "id": "poetry-2.5.3-py3-none-any.whl",
+            "version": "2.5.3",
+            "platform": "unknown",
+            "architecture": null,
+            "type": "release-asset",
+            "url": "https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3-py3-none-any.whl",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 307869
+          },
+          {
+            "id": "poetry-2.5.3.tar.gz",
+            "version": "2.5.3",
+            "platform": "linux",
+            "architecture": null,
+            "type": "tar.gz",
+            "url": "https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 3326029
+          },
           {
             "id": "poetry-2.5.2-py3-none-any.whl",
             "version": "2.5.2",
@@ -1503,30 +1527,6 @@
             "direct": true,
             "sha256": null,
             "sizeBytes": 1482460
-          },
-          {
-            "id": "poetry-1.6.1-py3-none-any.whl",
-            "version": "1.6.1",
-            "platform": "unknown",
-            "architecture": null,
-            "type": "release-asset",
-            "url": "https://github.com/python-poetry/poetry/releases/download/1.6.1/poetry-1.6.1-py3-none-any.whl",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 232811
-          },
-          {
-            "id": "poetry-1.6.1.tar.gz",
-            "version": "1.6.1",
-            "platform": "linux",
-            "architecture": null,
-            "type": "tar.gz",
-            "url": "https://github.com/python-poetry/poetry/releases/download/1.6.1/poetry-1.6.1.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 1475487
           }
         ],
         "commands": [],
@@ -1534,7 +1534,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-08T01:57:47.335Z",
+          "lastSuccessfulScanAt": "2026-12-08T18:19:17.637Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
