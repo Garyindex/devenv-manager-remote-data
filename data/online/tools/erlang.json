@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:16:09.768Z",
+  "generatedAt": "2026-12-10T02:58:41.471Z",
   "status": "partial",
   "tool": {
     "id": "erlang",
@@ -29,7 +29,7 @@
       "long": "OTP is a set of Erlang libraries, which consists of the Erlang runtime system, a number of ready-to-use components mainly written in Erlang, and a set of design principles for Erlang programs. Features Concurrency - Lightweight processes with message passing Distribution - Built-in support for distributed systems Fault Tolerance - Supervision trees and hot code swapping Soft Real-Time - Predictable low-latency response times High Availability - Design for systems that never stop Use Cases Erlang is used in telecoms, banking, e-commerce, instant messaging, and any system requiring high availability and scalability. Learn more at erlang.org.",
       "source": "choco",
       "homepage": "http://www.erlang.org/",
-      "lastUpdatedAt": "2026-12-09T11:16:05.661Z"
+      "lastUpdatedAt": "2026-12-10T02:58:38.411Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -98,7 +98,7 @@
         "priority": 10,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-09T11:16:05.454Z",
+          "scannedAt": "2026-12-10T02:58:38.212Z",
           "errors": []
         },
         "package": {
@@ -112,8 +112,8 @@
         },
         "links": {
           "homepage": "https://www.erlang.org/downloads",
-          "download": "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_win64_29.1.3.exe",
-          "releases": "https://github.com/erlang/otp/releases/tag/OTP-29.1.3",
+          "download": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.exe",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
@@ -121,7 +121,7 @@
           "long": "Erlang is a programming language and runtime system for building massively scalable soft real-time systems with requirements on high availability.",
           "source": "winget",
           "homepage": "https://www.erlang.org/downloads",
-          "lastUpdatedAt": "2026-12-09T11:16:05.454Z"
+          "lastUpdatedAt": "2026-12-10T02:58:38.212Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -142,9 +142,19 @@
         },
         "versions": [
           {
-            "version": "29.1.3",
+            "version": "29.2",
             "channel": "stable",
             "latest": true,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "29.1.3",
+            "channel": "stable",
+            "latest": false,
             "prerelease": false,
             "lts": null,
             "releaseDate": null,
@@ -243,6 +253,16 @@
           },
           {
             "version": "29.0",
+            "channel": "stable",
+            "latest": false,
+            "prerelease": false,
+            "lts": null,
+            "releaseDate": null,
+            "eolDate": null,
+            "changelogUrl": null
+          },
+          {
+            "version": "28.5.0.10",
             "channel": "stable",
             "latest": false,
             "prerelease": false,
@@ -420,39 +440,19 @@
             "releaseDate": null,
             "eolDate": null,
             "changelogUrl": null
-          },
-          {
-            "version": "28.0.2",
-            "channel": "stable",
-            "latest": false,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": null,
-            "eolDate": null,
-            "changelogUrl": null
-          },
-          {
-            "version": "28.0",
-            "channel": "stable",
-            "latest": false,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": null,
-            "eolDate": null,
-            "changelogUrl": null
           }
         ],
         "downloads": [
           {
             "id": "default",
-            "version": "29.1.3",
+            "version": "29.2",
             "platform": "windows",
             "architecture": null,
             "type": "nullsoft",
-            "url": "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_win64_29.1.3.exe",
+            "url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.exe",
             "urlType": "direct-installer",
             "direct": true,
-            "sha256": "d2107175ddf7bf410818c04db302ed63c413e77b5ee626ff27adb8eda16de248",
+            "sha256": "2574683369508d2b8fa2218ae7cd884b4214c115d9ab0b23f5758eeb41009da7",
             "sizeBytes": null
           }
         ],
@@ -550,7 +550,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-09T11:16:05.454Z",
+          "lastSuccessfulScanAt": "2026-12-10T02:58:38.212Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -597,7 +597,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-09T11:16:05.541Z",
+          "scannedAt": "2026-12-10T02:58:38.381Z",
           "errors": []
         },
         "package": {
@@ -614,7 +614,7 @@
         },
         "links": {
           "homepage": "https://www.erlang.org/",
-          "download": "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_src_29.1.3.tar.gz",
+          "download": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz",
           "releases": null,
           "docs": null
         },
@@ -623,7 +623,7 @@
           "long": "Programming language for highly scalable real-time systems",
           "source": "homebrew",
           "homepage": "https://www.erlang.org/",
-          "lastUpdatedAt": "2026-12-09T11:16:05.541Z"
+          "lastUpdatedAt": "2026-12-10T02:58:38.381Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -646,7 +646,7 @@
         },
         "versions": [
           {
-            "version": "29.1.3",
+            "version": "29.2",
             "channel": "stable",
             "latest": true,
             "prerelease": false,
@@ -689,14 +689,14 @@
         "downloads": [
           {
             "id": "default",
-            "version": "29.1.3",
+            "version": "29.2",
             "platform": "macos",
             "architecture": null,
             "type": "formula",
-            "url": "https://github.com/erlang/otp/releases/download/OTP-29.1.3/otp_src_29.1.3.tar.gz",
+            "url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz",
             "urlType": "direct-installer",
             "direct": true,
-            "sha256": "44d8ee7f0964537ddb328fe2f6307d3338c3fdd1b2826938d490907771ba70d2",
+            "sha256": "b5d2a40c3503c0f2e930e69eb349b50cdf6a52dbcbc56c7efc8c0942dd27d0b1",
             "sizeBytes": null
           }
         ],
@@ -760,7 +760,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-09T11:16:05.541Z",
+          "lastSuccessfulScanAt": "2026-12-10T02:58:38.381Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -806,7 +806,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-09T11:16:05.626Z",
+          "scannedAt": "2026-12-10T02:58:38.389Z",
           "errors": []
         },
         "package": {
@@ -832,7 +832,7 @@
           "long": "A programming language used to build massively scalable soft real-time systems with requirements on high availability.",
           "source": "scoop",
           "homepage": "https://www.erlang.org",
-          "lastUpdatedAt": "2026-12-09T11:16:05.626Z"
+          "lastUpdatedAt": "2026-12-10T02:58:38.389Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -854,7 +854,7 @@
         },
         "versions": [
           {
-            "version": "29.1.3",
+            "version": "29.2",
             "channel": "stable",
             "latest": true,
             "prerelease": false,
@@ -867,7 +867,7 @@
         "downloads": [
           {
             "id": "default",
-            "version": "29.1.3",
+            "version": "29.2",
             "platform": "windows",
             "architecture": null,
             "type": "scoop-manifest",
@@ -938,7 +938,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-09T11:16:05.626Z",
+          "lastSuccessfulScanAt": "2026-12-10T02:58:38.389Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -984,7 +984,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-09T11:16:05.661Z",
+          "scannedAt": "2026-12-10T02:58:38.411Z",
           "errors": []
         },
         "package": {
@@ -1010,7 +1010,7 @@
           "long": "OTP is a set of Erlang libraries, which consists of the Erlang runtime system, a number of ready-to-use components mainly written in Erlang, and a set of design principles for Erlang programs. Features Concurrency - Lightweight processes with message passing Distribution - Built-in support for distributed systems Fault Tolerance - Supervision trees and hot code swapping Soft Real-Time - Predictable low-latency response times High Availability - Design for systems that never stop Use Cases Erlang is used in telecoms, banking, e-commerce, instant messaging, and any system requiring high availability and scalability. Learn more at erlang.org.",
           "source": "choco",
           "homepage": "http://www.erlang.org/",
-          "lastUpdatedAt": "2026-12-09T11:16:05.661Z"
+          "lastUpdatedAt": "2026-12-10T02:58:38.411Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1414,7 +1414,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-09T11:16:05.661Z",
+          "lastSuccessfulScanAt": "2026-12-10T02:58:38.411Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
