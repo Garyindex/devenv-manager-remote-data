@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T02:58:41.471Z",
+  "generatedAt": "2026-12-10T22:36:41.994Z",
   "status": "partial",
   "tool": {
     "id": "redis",
@@ -29,7 +29,7 @@
       "long": "The MS Open Tech Redis on Windows was frozen at version 3.x when it was archived few years ago. Since that time there were a few new major releases of Redis on Linux. Reading the release notes for Redis 4.x and Redis 5.x, one can see that there are several security vulnerabilities that were fixed since. The current package might pose risk to systems and it is better to retire it. As an alternative to the old package we recommend using Memurai which is on par with Redis 5.x and has the known security vulnerabilities addressed.",
       "source": "choco",
       "homepage": "https://github.com/microsoftarchive/redis",
-      "lastUpdatedAt": "2026-12-10T02:58:30.456Z"
+      "lastUpdatedAt": "2026-12-10T22:36:30.405Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -97,31 +97,33 @@
         "official": true,
         "priority": 10,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-10T02:58:30.141Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-10T22:36:28.962Z",
+          "errors": [
+            "details: winget exited with 2316632065"
+          ]
         },
         "package": {
           "name": "Redis",
-          "publisher": "MSOpenTech",
-          "author": "Salvatore Sanfilippo",
-          "description": "Redis is an open source, BSD licensed, advanced key-value cache and store. It is often referred to as a data structure server since keys can contain strings, hashes, lists, sets, sorted sets, bitmaps and hyperloglogs. This is a Windows port maintained by Microsoft Archive",
-          "license": "BSD-3-Clause",
-          "licenseUrl": "https://github.com/microsoftarchive/redis/blob/3.0/license.txt",
+          "publisher": null,
+          "author": null,
+          "description": null,
+          "license": null,
+          "licenseUrl": null,
           "tags": []
         },
         "links": {
-          "homepage": "https://github.com/microsoftarchive/redis",
-          "download": "https://github.com/microsoftarchive/redis/releases/download/win-3.0.504/Redis-x64-3.0.504.msi",
-          "releases": "https://github.com/microsoftarchive/redis/releases/tag/win-3.0.504",
+          "homepage": "https://redis.io/",
+          "download": "https://redis.io/",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
-          "short": "Redis is an open source, BSD licensed, advanced key-value cache and store. It is often referred to as a data structure server since keys can contain strings, hashes, lists, sets, sorted sets, bitmaps and hyperloglogs. This is a Windows port maintained by Microsoft Archive",
-          "long": "Redis is an open source, BSD licensed, advanced key-value cache and store. It is often referred to as a data structure server since keys can contain strings, hashes, lists, sets, sorted sets, bitmaps and hyperloglogs. This is a Windows port maintained by Microsoft Archive",
+          "short": null,
+          "long": null,
           "source": "winget",
-          "homepage": "https://github.com/microsoftarchive/redis",
-          "lastUpdatedAt": "2026-12-10T02:58:30.141Z"
+          "homepage": "https://redis.io/",
+          "lastUpdatedAt": "2026-12-10T22:36:28.962Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -158,11 +160,11 @@
             "version": "3.0.504",
             "platform": "windows",
             "architecture": null,
-            "type": "wix",
-            "url": "https://github.com/microsoftarchive/redis/releases/download/win-3.0.504/Redis-x64-3.0.504.msi",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": "1270bacbfafd7fa60af905abbe01d419beb6fbb20aa9350170ce7b93777f98d0",
+            "type": "package-manager",
+            "url": "https://redis.io/",
+            "urlType": "download-page",
+            "direct": false,
+            "sha256": null,
             "sizeBytes": null
           }
         ],
@@ -257,11 +259,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "medium",
+          "score": 65,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-10T02:58:30.141Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 1,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -307,7 +309,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-10T02:58:30.299Z",
+          "scannedAt": "2026-12-10T22:36:30.354Z",
           "errors": []
         },
         "package": {
@@ -333,7 +335,7 @@
           "long": "Persistent key-value database, with built-in net interface",
           "source": "homebrew",
           "homepage": "https://redis.io/",
-          "lastUpdatedAt": "2026-12-10T02:58:30.299Z"
+          "lastUpdatedAt": "2026-12-10T22:36:30.354Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -460,7 +462,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-10T02:58:30.299Z",
+          "lastSuccessfulScanAt": "2026-12-10T22:36:30.354Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -506,7 +508,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-10T02:58:30.354Z",
+          "scannedAt": "2026-12-10T22:36:30.393Z",
           "errors": []
         },
         "package": {
@@ -532,7 +534,7 @@
           "long": "In-memory data structure store, used as a database, cache and message broker",
           "source": "scoop",
           "homepage": "https://redis.io",
-          "lastUpdatedAt": "2026-12-10T02:58:30.354Z"
+          "lastUpdatedAt": "2026-12-10T22:36:30.393Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -638,7 +640,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-10T02:58:30.354Z",
+          "lastSuccessfulScanAt": "2026-12-10T22:36:30.393Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -684,7 +686,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-10T02:58:30.456Z",
+          "scannedAt": "2026-12-10T22:36:30.405Z",
           "errors": []
         },
         "package": {
@@ -711,7 +713,7 @@
           "long": "The MS Open Tech Redis on Windows was frozen at version 3.x when it was archived few years ago. Since that time there were a few new major releases of Redis on Linux. Reading the release notes for Redis 4.x and Redis 5.x, one can see that there are several security vulnerabilities that were fixed since. The current package might pose risk to systems and it is better to retire it. As an alternative to the old package we recommend using Memurai which is on par with Redis 5.x and has the known security vulnerabilities addressed.",
           "source": "choco",
           "homepage": "https://github.com/microsoftarchive/redis",
-          "lastUpdatedAt": "2026-12-10T02:58:30.456Z"
+          "lastUpdatedAt": "2026-12-10T22:36:30.405Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -966,7 +968,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-10T02:58:30.456Z",
+          "lastSuccessfulScanAt": "2026-12-10T22:36:30.405Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
