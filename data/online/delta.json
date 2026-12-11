@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:36:41.994Z",
-  "fromGeneratedAt": "2026-12-10T02:58:41.471Z",
-  "toGeneratedAt": "2026-12-10T22:36:41.994Z",
+  "generatedAt": "2026-12-11T15:01:24.256Z",
+  "fromGeneratedAt": "2026-12-10T22:36:41.994Z",
+  "toGeneratedAt": "2026-12-11T15:01:24.256Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 21,
+    "changedTools": 16,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 32,
+    "versionChanges": 22,
     "qualityChanges": 1
   },
   "changes": {
@@ -20,251 +20,176 @@
       "github_cli",
       "neovim",
       "vim",
-      "node_lts",
-      "node_current",
-      "deno",
+      "pnpm",
       "uv",
-      "pipx",
+      "miniconda",
       "maven",
       "gradle",
-      "pulumi",
       "aws_cli",
       "postman",
-      "pgadmin",
       "redis",
-      "julia",
+      "flutter",
       "netlify_cli",
-      "stripe_cli",
       "supabase_cli",
-      "erlang",
-      "godot"
+      "godot",
+      "unity_hub"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
         "toolId": "github_cli",
-        "sourceId": "github",
-        "manager": "github",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "2.106.1",
+        "to": "2.107.0"
+      },
+      {
+        "toolId": "github_cli",
+        "sourceId": "scoop",
+        "manager": "scoop",
         "from": "2.106.1",
         "to": "2.107.0"
       },
       {
         "toolId": "neovim",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "0.13.0",
-        "to": "nightly"
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "0.12.7",
+        "to": "0.13.1-beta"
       },
       {
         "toolId": "vim",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "9.2.1499",
-        "to": "9.2.1509"
+        "from": "9.2.1509",
+        "to": "9.2.1514"
       },
       {
-        "toolId": "vim",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "9.2.1491",
-        "to": "9.2.1499"
-      },
-      {
-        "toolId": "node_lts",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "24.23.0",
-        "to": "26.15.0"
-      },
-      {
-        "toolId": "node_current",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "22.24.0",
-        "to": "26.15.0"
-      },
-      {
-        "toolId": "deno",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2.9.8",
-        "to": "2.9.9"
-      },
-      {
-        "toolId": "uv",
+        "toolId": "pnpm",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "0.13.13",
-        "to": "0.13.14"
+        "from": "12.26.0",
+        "to": "12.29.0"
       },
       {
-        "toolId": "uv",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "0.13.13",
-        "to": "0.13.14"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "0.13.13",
-        "to": "0.13.14"
-      },
-      {
-        "toolId": "pipx",
+        "toolId": "pnpm",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "1.19.3",
-        "to": "1.19.4"
+        "from": "12.28.0",
+        "to": "12.29.0"
       },
       {
-        "toolId": "pipx",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "1.19.4",
-        "to": "1.20.0"
+        "toolId": "uv",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.13.13",
+        "to": "0.13.14"
+      },
+      {
+        "toolId": "miniconda",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "26.9.4.1",
+        "to": "26.10.0"
       },
       {
         "toolId": "maven",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "3.10.2",
         "to": "3.10.3"
       },
       {
         "toolId": "gradle",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "9.9.3",
         "to": "9.9.4"
       },
       {
-        "toolId": "pulumi",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "3.279.0",
-        "to": "3.280.0"
+        "toolId": "aws_cli",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "2.43.6",
+        "to": "2.43.7"
       },
       {
         "toolId": "aws_cli",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "2.43.6",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "2.43.5",
         "to": "2.43.7"
       },
       {
         "toolId": "aws_cli",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "2.43.4",
-        "to": "2.43.5"
+        "from": "2.43.5",
+        "to": "2.43.6"
       },
       {
         "toolId": "postman",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "12.40.2",
-        "to": "12.40.3"
+        "from": "12.40.3",
+        "to": "12.40.4"
       },
       {
         "toolId": "postman",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "12.40.2",
-        "to": "12.40.3"
+        "from": "12.40.3",
+        "to": "12.40.4"
       },
       {
         "toolId": "postman",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "12.40.2",
-        "to": "12.40.3"
+        "from": "12.40.3",
+        "to": "12.40.4"
       },
       {
-        "toolId": "postman",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "12.40.1",
-        "to": "12.40.2"
-      },
-      {
-        "toolId": "pgadmin",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "9.19",
-        "to": "9.20"
-      },
-      {
-        "toolId": "julia",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "1.13.4",
-        "to": "1.13.5"
-      },
-      {
-        "toolId": "julia",
+        "toolId": "flutter",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "1.13.4",
-        "to": "1.13.5"
+        "from": "3.50.2",
+        "to": "3.50.3"
       },
       {
         "toolId": "netlify_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "27.25.0",
-        "to": "27.27.0"
-      },
-      {
-        "toolId": "stripe_cli",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "1.56.1",
-        "to": "1.56.2"
+        "from": "27.27.0",
+        "to": "27.28.0"
       },
       {
         "toolId": "supabase_cli",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "3.5.0",
-        "to": "3.6.0"
+        "sourceId": "github",
+        "manager": "github",
+        "from": "4.0.0-next.111",
+        "to": "4.0.0-next.113"
       },
       {
-        "toolId": "supabase_cli",
+        "toolId": "godot",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "4.7.2",
+        "to": "4.8"
+      },
+      {
+        "toolId": "godot",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "3.5.0",
-        "to": "3.6.0"
+        "from": "4.7.2",
+        "to": "4.8"
       },
       {
-        "toolId": "supabase_cli",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "4.0.0-next.109",
-        "to": "4.0.0-next.111"
-      },
-      {
-        "toolId": "erlang",
+        "toolId": "unity_hub",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "29.1.3",
-        "to": "29.2.0"
-      },
-      {
-        "toolId": "godot",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "4.8.0-rc3",
-        "to": "4.8.0-beta5"
-      },
-      {
-        "toolId": "godot",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "3.6.3-stable",
-        "to": "4.8-stable"
+        "from": "4.0.2",
+        "to": "4.0.3"
       }
     ],
     "qualityChanges": [
@@ -272,8 +197,8 @@
         "toolId": "redis",
         "sourceId": "winget",
         "manager": "winget",
-        "from": 100,
-        "to": 65
+        "from": 65,
+        "to": 100
       }
     ]
   }
