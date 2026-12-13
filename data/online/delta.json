@@ -1,30 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:30:44.340Z",
-  "fromGeneratedAt": "2026-12-11T15:01:24.256Z",
-  "toGeneratedAt": "2026-12-12T09:30:44.340Z",
+  "generatedAt": "2026-12-13T04:22:56.760Z",
+  "fromGeneratedAt": "2026-12-12T09:30:44.340Z",
+  "toGeneratedAt": "2026-12-13T04:22:56.760Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 12,
+    "changedTools": 13,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 18,
+    "versionChanges": 21,
     "qualityChanges": 0
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
-      "github_cli",
-      "neovim",
+      "github_desktop",
+      "vscode",
+      "pnpm",
+      "uv",
       "pipx",
-      "maven",
-      "docker_desktop",
-      "google_cloud_sdk",
+      "aws_cli",
       "postman",
-      "netlify_cli",
+      "sysmon",
+      "julia",
       "stripe_cli",
       "supabase_cli",
       "godot",
@@ -34,86 +35,107 @@
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "github_cli",
+        "toolId": "github_desktop",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "2.106.1",
-        "to": "2.107.0"
+        "from": "3.7.2",
+        "to": "4.0.0"
       },
       {
-        "toolId": "neovim",
+        "toolId": "vscode",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "1.149.0",
+        "to": "1.149.1"
+      },
+      {
+        "toolId": "pnpm",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "0.13.1-beta",
-        "to": "0.13.0"
+        "from": "12.28.0",
+        "to": "12.29.0"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "0.13.14",
+        "to": "0.13.15"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.13.14",
+        "to": "0.13.15"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "0.13.14",
+        "to": "0.13.15"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "0.13.13",
+        "to": "0.13.14"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "0.13.14",
+        "to": "0.13.15"
       },
       {
         "toolId": "pipx",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "1.19.4",
-        "to": "1.20.0"
+        "from": "1.20.0",
+        "to": "1.21.1"
       },
       {
         "toolId": "pipx",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "1.20.0",
-        "to": "1.21.1"
+        "from": "1.21.1",
+        "to": "1.21.2"
       },
       {
-        "toolId": "maven",
+        "toolId": "aws_cli",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "3.10.2",
-        "to": "3.10.3"
-      },
-      {
-        "toolId": "docker_desktop",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "4.101.0",
-        "to": "4.102.0"
-      },
-      {
-        "toolId": "google_cloud_sdk",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "593.0.0",
-        "to": "595.0.0"
+        "from": "2.43.6",
+        "to": "2.43.7"
       },
       {
         "toolId": "postman",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "12.40.2",
-        "to": "12.40.3"
+        "from": "12.40.3",
+        "to": "12.40.4"
       },
       {
-        "toolId": "netlify_cli",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "27.28.0",
-        "to": "27.29.0"
+        "toolId": "sysmon",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "15.22",
+        "to": "15.3"
       },
       {
-        "toolId": "stripe_cli",
+        "toolId": "julia",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "1.56.2",
-        "to": "1.56.3"
+        "from": "1.13.4",
+        "to": "1.13.5"
       },
       {
         "toolId": "stripe_cli",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "1.56.1",
-        "to": "1.56.2"
-      },
-      {
-        "toolId": "stripe_cli",
-        "sourceId": "github",
-        "manager": "github",
         "from": "1.56.2",
         "to": "1.56.3"
       },
@@ -121,43 +143,43 @@
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.113",
-        "to": "4.0.0-next.115"
+        "from": "4.0.0-next.115",
+        "to": "4.0.0-next.116"
       },
       {
         "toolId": "godot",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "4.7.2",
-        "to": "4.8"
-      },
-      {
-        "toolId": "hugo",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "0.171.2",
-        "to": "0.172.1"
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "4.8.0-beta5",
+        "to": "4.8.0"
       },
       {
         "toolId": "hugo",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "0.172.0",
-        "to": "0.172.1"
+        "from": "0.172.1",
+        "to": "0.172.2"
       },
       {
         "toolId": "hugo",
         "sourceId": "scoop",
         "manager": "scoop",
+        "from": "0.172.1",
+        "to": "0.172.2"
+      },
+      {
+        "toolId": "hugo",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "0.172.0",
-        "to": "0.172.1"
+        "to": "0.172.2"
       },
       {
         "toolId": "hugo",
         "sourceId": "github",
         "manager": "github",
-        "from": "0.172.0",
-        "to": "0.172.1"
+        "from": "0.172.1",
+        "to": "0.172.2"
       }
     ],
     "qualityChanges": []
