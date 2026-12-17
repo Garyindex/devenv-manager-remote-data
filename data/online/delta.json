@@ -1,229 +1,102 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:49:10.532Z",
-  "fromGeneratedAt": "2026-12-16T21:02:07.039Z",
-  "toGeneratedAt": "2026-12-17T05:49:10.532Z",
+  "generatedAt": "2026-12-17T12:59:31.346Z",
+  "fromGeneratedAt": "2026-12-17T05:49:10.532Z",
+  "toGeneratedAt": "2026-12-17T12:59:31.346Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 15,
+    "changedTools": 7,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 27,
+    "versionChanges": 10,
     "qualityChanges": 2
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
-      "github_cli",
-      "github_desktop",
-      "vscode",
       "jetbrains_toolbox",
       "vim",
       "jq",
       "pnpm",
-      "uv",
-      "kubectl",
-      "aws_cli",
-      "cloudflared",
       "postman",
-      "mongodb_compass",
-      "wireshark",
-      "sysmon"
+      "supabase_cli",
+      "pandoc"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "github_cli",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "2.106.1",
-        "to": "2.108.0"
-      },
-      {
-        "toolId": "github_cli",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "2.107.0",
-        "to": "2.108.0"
-      },
-      {
-        "toolId": "github_cli",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "2.107.0",
-        "to": "2.108.0"
-      },
-      {
-        "toolId": "github_cli",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "2.107.0",
-        "to": "2.108.0"
-      },
-      {
-        "toolId": "github_desktop",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "4.0.0",
-        "to": "4.0.1"
-      },
-      {
-        "toolId": "github_desktop",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "4.0.0-0f104a18",
-        "to": "4.0.1-53be01da"
-      },
-      {
-        "toolId": "vscode",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "1.149.1",
-        "to": "1.151.0"
-      },
-      {
         "toolId": "jetbrains_toolbox",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "3.10.1.0",
-        "to": null
+        "from": null,
+        "to": "3.10.1.0"
       },
       {
         "toolId": "vim",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "9.2.1531",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "9.2.1479",
         "to": "9.2.1536"
       },
       {
         "toolId": "pnpm",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "12.29.0",
-        "to": "12.30.0"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "0.13.16",
-        "to": "0.13.17"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "0.13.16",
-        "to": "0.13.17"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "0.13.16",
-        "to": "0.13.17"
-      },
-      {
-        "toolId": "uv",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "0.13.16",
-        "to": "0.13.17"
-      },
-      {
-        "toolId": "kubectl",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "1.37.4",
-        "to": "1.38.0"
-      },
-      {
-        "toolId": "kubectl",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "1.37.4",
-        "to": "1.38.0"
-      },
-      {
-        "toolId": "kubectl",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "1.37.4",
-        "to": "1.38.0"
-      },
-      {
-        "toolId": "aws_cli",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "2.44.1",
-        "to": "2.44.2"
-      },
-      {
-        "toolId": "aws_cli",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "2.44.1",
-        "to": "2.44.2"
-      },
-      {
-        "toolId": "cloudflared",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "2026.12.0",
-        "to": "2026.12.1"
-      },
-      {
-        "toolId": "cloudflared",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "2026.12.0",
-        "to": "2026.12.1"
+        "from": "12.30.0",
+        "to": "12.30.1"
       },
       {
         "toolId": "postman",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "12.41.1",
-        "to": "12.41.2"
-      },
-      {
-        "toolId": "mongodb_compass",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "1.54.0.0",
-        "to": "1.54.1.0"
+        "from": "12.41.2",
+        "to": "12.41.3"
       },
       {
-        "toolId": "wireshark",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "4.6.10",
-        "to": "5.0.1"
-      },
-      {
-        "toolId": "wireshark",
+        "toolId": "postman",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "5.0.0",
-        "to": "5.0.1"
+        "from": "12.41.2",
+        "to": "12.41.3"
       },
       {
-        "toolId": "wireshark",
+        "toolId": "postman",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "5.0.0",
-        "to": "5.0.1"
+        "from": "12.41.2",
+        "to": "12.41.3"
       },
       {
-        "toolId": "sysmon",
+        "toolId": "supabase_cli",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "4.0.0-next.137",
+        "to": "4.0.0-next.140"
+      },
+      {
+        "toolId": "pandoc",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "15.3",
-        "to": "15.31"
+        "from": "3.14",
+        "to": "3.15"
+      },
+      {
+        "toolId": "pandoc",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "3.14",
+        "to": "3.15"
+      },
+      {
+        "toolId": "pandoc",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "3.14",
+        "to": "3.15"
       }
     ],
     "qualityChanges": [
@@ -231,15 +104,15 @@
         "toolId": "jetbrains_toolbox",
         "sourceId": "winget",
         "manager": "winget",
-        "from": 100,
-        "to": 65
+        "from": 65,
+        "to": 100
       },
       {
         "toolId": "jq",
         "sourceId": "winget",
         "manager": "winget",
-        "from": 100,
-        "to": 65
+        "from": 65,
+        "to": 100
       }
     ]
   }
