@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:41:40.751Z",
-  "fromGeneratedAt": "2026-12-18T05:18:35.556Z",
-  "toGeneratedAt": "2026-12-18T12:41:40.751Z",
+  "generatedAt": "2026-12-18T21:57:52.657Z",
+  "fromGeneratedAt": "2026-12-18T12:41:40.751Z",
+  "toGeneratedAt": "2026-12-18T21:57:52.657Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 9,
+    "changedTools": 10,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 9,
+    "versionChanges": 13,
     "qualityChanges": 0
   },
   "changes": {
@@ -18,80 +18,109 @@
     "removedTools": [],
     "changedTools": [
       "vim",
-      "node_lts",
-      "node_current",
-      "opentofu",
+      "pnpm",
+      "nvm_windows",
+      "cmake",
       "aws_cli",
-      "cloudflared",
-      "insomnia",
+      "google_cloud_sdk",
+      "android_studio",
+      "stripe_cli",
       "supabase_cli",
-      "php"
+      "hugo"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
         "toolId": "vim",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "9.2.1531",
+        "to": "9.2.1536"
+      },
+      {
+        "toolId": "pnpm",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "9.2.1536",
-        "to": "9.2.1541"
+        "from": "12.29.0",
+        "to": "12.30.1"
       },
       {
-        "toolId": "node_lts",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "26.15.0",
-        "to": "26.15.1"
+        "toolId": "nvm_windows",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "2.0.1",
+        "to": "2.1.0"
       },
       {
-        "toolId": "node_current",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "26.15.0",
-        "to": "26.15.1"
+        "toolId": "nvm_windows",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "2.1.0-beta.18",
+        "to": "2.1.0"
       },
       {
-        "toolId": "opentofu",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "1.13.11",
-        "to": "1.13.12"
+        "toolId": "cmake",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "4.4.6",
+        "to": "4.5.2"
       },
       {
         "toolId": "aws_cli",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2.44.2",
-        "to": "2.44.3"
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "2.44.3",
+        "to": "2.44.4"
       },
       {
-        "toolId": "cloudflared",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2026.12.1",
-        "to": "2026.12.2"
+        "toolId": "google_cloud_sdk",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "596.0.0",
+        "to": "596.0.1"
       },
       {
-        "toolId": "insomnia",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "core@13.5.0",
-        "to": "core@13.6.0-beta.0"
+        "toolId": "android_studio",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "2026.2.3.6",
+        "to": "2026.2.3.7"
+      },
+      {
+        "toolId": "stripe_cli",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "1.56.4",
+        "to": "1.57.0"
       },
       {
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.145",
-        "to": "4.0.0-next.146"
+        "from": "4.0.0-next.146",
+        "to": "4.0.0-next.151"
       },
       {
-        "toolId": "php",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "8.2.36",
-        "to": "8.2.37"
+        "toolId": "hugo",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.172.3",
+        "to": "0.172.4"
+      },
+      {
+        "toolId": "hugo",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "0.172.3",
+        "to": "0.172.4"
+      },
+      {
+        "toolId": "hugo",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "0.172.3",
+        "to": "0.172.4"
       }
     ],
     "qualityChanges": []
