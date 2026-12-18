@@ -1,77 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:02:23.752Z",
-  "fromGeneratedAt": "2026-12-17T12:59:31.346Z",
-  "toGeneratedAt": "2026-12-17T22:02:23.752Z",
+  "generatedAt": "2026-12-18T05:18:35.556Z",
+  "fromGeneratedAt": "2026-12-17T22:02:23.752Z",
+  "toGeneratedAt": "2026-12-18T05:18:35.556Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 19,
+    "changedTools": 14,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 28,
+    "versionChanges": 21,
     "qualityChanges": 3
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
-      "github_cli",
-      "node_lts",
+      "github_desktop",
+      "vim",
       "node_current",
-      "npm",
       "python_311",
       "uv",
       "pipx",
-      "rustup",
       "go",
-      "cmake",
       "opentofu",
       "aws_cli",
+      "google_cloud_sdk",
       "cloudflared",
-      "android_studio",
-      "rstudio",
-      "netlify_cli",
-      "supabase_cli",
-      "prisma_cli",
-      "php"
+      "postman",
+      "stripe_cli",
+      "supabase_cli"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "github_cli",
+        "toolId": "github_desktop",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "2.107.0",
-        "to": "2.108.0"
+        "from": "4.0.0",
+        "to": "4.0.1"
       },
       {
-        "toolId": "node_lts",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "26.15.0",
-        "to": "26.15.1"
-      },
-      {
-        "toolId": "node_lts",
+        "toolId": "vim",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "26.15.0",
-        "to": "26.15.1"
+        "from": "9.2.1536",
+        "to": "9.2.1541"
       },
       {
         "toolId": "node_current",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "26.15.0",
-        "to": "26.15.1"
-      },
-      {
-        "toolId": "npm",
-        "sourceId": "winget",
-        "manager": "winget",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "26.15.0",
         "to": "26.15.1"
       },
@@ -79,132 +60,118 @@
         "toolId": "python_311",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "3.11.9",
-        "to": null
+        "from": null,
+        "to": "3.11.9"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "0.13.17",
+        "to": "0.14.0"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "0.13.17",
+        "to": "0.14.0"
       },
       {
         "toolId": "uv",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "0.13.16",
-        "to": null
+        "from": null,
+        "to": "0.13.17"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "0.13.17",
+        "to": "0.14.0"
       },
       {
         "toolId": "pipx",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "1.21.5",
-        "to": "1.21.7"
-      },
-      {
-        "toolId": "rustup",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "1.29.3",
-        "to": "1.29.4"
+        "from": "1.21.7",
+        "to": "1.21.8"
       },
       {
         "toolId": "go",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "1.27.4",
-        "to": null
-      },
-      {
-        "toolId": "cmake",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "4.5.0",
-        "to": "4.4.6"
+        "from": null,
+        "to": "1.27.5"
       },
       {
         "toolId": "opentofu",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "1.13.11",
-        "to": "1.13.12"
-      },
-      {
-        "toolId": "opentofu",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "1.13.11",
-        "to": "1.13.12"
-      },
-      {
-        "toolId": "opentofu",
-        "sourceId": "github",
-        "manager": "github",
+        "sourceId": "winget",
+        "manager": "winget",
         "from": "1.13.11",
         "to": "1.13.12"
       },
       {
         "toolId": "aws_cli",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "winget",
+        "manager": "winget",
         "from": "2.44.2",
         "to": "2.44.3"
       },
       {
         "toolId": "aws_cli",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2.44.1",
-        "to": "2.44.2"
-      },
-      {
-        "toolId": "cloudflared",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "2026.12.1",
-        "to": "2026.12.2"
-      },
-      {
-        "toolId": "cloudflared",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2026.12.0",
-        "to": "2026.12.1"
-      },
-      {
-        "toolId": "cloudflared",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "2026.12.1",
-        "to": "2026.12.2"
-      },
-      {
-        "toolId": "android_studio",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "2026.2.3.6,rabbit3",
-        "to": "2026.2.3.7,rabbit3-patch1"
+        "from": "2.44.2",
+        "to": "2.44.3"
       },
       {
-        "toolId": "rstudio",
+        "toolId": "google_cloud_sdk",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "596.0.0",
+        "to": "596.0.1"
+      },
+      {
+        "toolId": "cloudflared",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "2026.11.1+204",
-        "to": "2026.12.0+298"
+        "from": "2026.12.1",
+        "to": "2026.12.2"
       },
       {
-        "toolId": "rstudio",
+        "toolId": "cloudflared",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "2026.12.1",
+        "to": "2026.12.2"
+      },
+      {
+        "toolId": "postman",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "2026.11.1",
-        "to": "2026.12.0"
+        "from": "12.41.2",
+        "to": "12.41.3"
       },
       {
-        "toolId": "netlify_cli",
+        "toolId": "stripe_cli",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "1.56.4",
+        "to": "1.57.0"
+      },
+      {
+        "toolId": "stripe_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "27.29.0",
-        "to": "27.31.0"
+        "from": "1.56.4",
+        "to": "1.57.0"
       },
       {
         "toolId": "supabase_cli",
-        "sourceId": "scoop",
-        "manager": "scoop",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "3.6.0",
         "to": "3.7.0"
       },
@@ -212,29 +179,8 @@
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.140",
-        "to": "4.0.0-next.143"
-      },
-      {
-        "toolId": "prisma_cli",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "8.0.0-rc.28",
-        "to": "8.0.0-rc.29"
-      },
-      {
-        "toolId": "php",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "8.6.0",
-        "to": "8.6.1"
-      },
-      {
-        "toolId": "php",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "8.6.0",
-        "to": "8.6.1"
+        "from": "4.0.0-next.143",
+        "to": "4.0.0-next.145"
       }
     ],
     "qualityChanges": [
@@ -242,22 +188,22 @@
         "toolId": "python_311",
         "sourceId": "choco",
         "manager": "choco",
-        "from": 100,
-        "to": 40
+        "from": 40,
+        "to": 100
       },
       {
         "toolId": "uv",
         "sourceId": "choco",
         "manager": "choco",
-        "from": 100,
-        "to": 40
+        "from": 40,
+        "to": 100
       },
       {
         "toolId": "go",
         "sourceId": "choco",
         "manager": "choco",
-        "from": 100,
-        "to": 40
+        "from": 40,
+        "to": 100
       }
     ]
   }
