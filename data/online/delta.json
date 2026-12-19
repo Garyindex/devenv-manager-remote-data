@@ -1,124 +1,167 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:57:52.657Z",
-  "fromGeneratedAt": "2026-12-18T12:41:40.751Z",
-  "toGeneratedAt": "2026-12-18T21:57:52.657Z",
+  "generatedAt": "2026-12-19T05:07:13.943Z",
+  "fromGeneratedAt": "2026-12-18T21:57:52.657Z",
+  "toGeneratedAt": "2026-12-19T05:07:13.943Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 10,
+    "changedTools": 11,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 13,
+    "versionChanges": 19,
     "qualityChanges": 0
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
-      "vim",
+      "vscode",
+      "windows_terminal",
       "pnpm",
-      "nvm_windows",
+      "bun",
+      "uv",
+      "pipx",
       "cmake",
       "aws_cli",
-      "google_cloud_sdk",
+      "postman",
       "android_studio",
-      "stripe_cli",
-      "supabase_cli",
       "hugo"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "vim",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "9.2.1531",
-        "to": "9.2.1536"
+        "toolId": "vscode",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "1.151.0",
+        "to": "1.151.1"
+      },
+      {
+        "toolId": "windows_terminal",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "1.25.3131.0",
+        "to": "1.25.3521.0"
+      },
+      {
+        "toolId": "windows_terminal",
+        "sourceId": "github",
+        "manager": "github",
+        "from": "1.26.3133.0",
+        "to": "1.26.3522.0"
       },
       {
         "toolId": "pnpm",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
+        "sourceId": "winget",
+        "manager": "winget",
         "from": "12.29.0",
         "to": "12.30.1"
       },
       {
-        "toolId": "nvm_windows",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "2.0.1",
-        "to": "2.1.0"
+        "toolId": "bun",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "1.4.5",
+        "to": "1.5.0"
       },
       {
-        "toolId": "nvm_windows",
+        "toolId": "bun",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "1.4.5",
+        "to": "1.5.0"
+      },
+      {
+        "toolId": "bun",
         "sourceId": "github",
         "manager": "github",
-        "from": "2.1.0-beta.18",
-        "to": "2.1.0"
+        "from": "bun-v1.4.5",
+        "to": "bun-v1.5.0"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "0.13.17",
+        "to": "0.14.0"
+      },
+      {
+        "toolId": "uv",
+        "sourceId": "choco",
+        "manager": "choco",
+        "from": "0.13.17",
+        "to": "0.14.0"
+      },
+      {
+        "toolId": "pipx",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "1.21.5",
+        "to": "1.21.8"
       },
       {
         "toolId": "cmake",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "4.4.6",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "4.5.1",
         "to": "4.5.2"
+      },
+      {
+        "toolId": "aws_cli",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "2.44.3",
+        "to": "2.44.5"
+      },
+      {
+        "toolId": "aws_cli",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "2.44.3",
+        "to": "2.44.5"
       },
       {
         "toolId": "aws_cli",
         "sourceId": "scoop",
         "manager": "scoop",
-        "from": "2.44.3",
-        "to": "2.44.4"
+        "from": "2.44.4",
+        "to": "2.44.5"
       },
       {
-        "toolId": "google_cloud_sdk",
+        "toolId": "postman",
         "sourceId": "winget",
         "manager": "winget",
-        "from": "596.0.0",
-        "to": "596.0.1"
+        "from": "12.41.3",
+        "to": "12.41.5"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "12.41.3",
+        "to": "12.41.7"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "12.41.3",
+        "to": "12.41.7"
       },
       {
         "toolId": "android_studio",
-        "sourceId": "winget",
-        "manager": "winget",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "2026.2.3.6",
         "to": "2026.2.3.7"
       },
       {
-        "toolId": "stripe_cli",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "1.56.4",
-        "to": "1.57.0"
-      },
-      {
-        "toolId": "supabase_cli",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "4.0.0-next.146",
-        "to": "4.0.0-next.151"
-      },
-      {
         "toolId": "hugo",
-        "sourceId": "homebrew",
-        "manager": "homebrew",
-        "from": "0.172.3",
-        "to": "0.172.4"
-      },
-      {
-        "toolId": "hugo",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "0.172.3",
-        "to": "0.172.4"
-      },
-      {
-        "toolId": "hugo",
-        "sourceId": "github",
-        "manager": "github",
+        "sourceId": "winget",
+        "manager": "winget",
         "from": "0.172.3",
         "to": "0.172.4"
       }
