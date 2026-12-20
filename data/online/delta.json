@@ -1,64 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T17:19:13.628Z",
-  "fromGeneratedAt": "2026-12-20T12:10:54.886Z",
-  "toGeneratedAt": "2026-12-20T17:19:13.628Z",
+  "generatedAt": "2026-12-20T21:34:38.272Z",
+  "fromGeneratedAt": "2026-12-20T17:19:13.628Z",
+  "toGeneratedAt": "2026-12-20T21:34:38.272Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
     "removedTools": 0,
-    "changedTools": 4,
+    "changedTools": 5,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 5,
+    "versionChanges": 6,
     "qualityChanges": 1
   },
   "changes": {
     "addedTools": [],
     "removedTools": [],
     "changedTools": [
+      "pipx",
+      "llvm",
       "pulumi",
-      "postman",
-      "supabase_cli",
+      "dbeaver",
       "blender"
     ],
     "addedSources": [],
     "removedSources": [],
     "versionChanges": [
       {
-        "toolId": "pulumi",
+        "toolId": "pipx",
         "sourceId": "homebrew",
         "manager": "homebrew",
-        "from": "3.281.0",
-        "to": "3.282.0"
+        "from": "1.21.8",
+        "to": "1.22.0"
+      },
+      {
+        "toolId": "llvm",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "23.1.7",
+        "to": "23.1.8"
       },
       {
         "toolId": "pulumi",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "3.281.0",
-        "to": "3.282.0"
-      },
-      {
-        "toolId": "pulumi",
-        "sourceId": "github",
-        "manager": "github",
-        "from": "3.281.0",
-        "to": "3.282.0"
-      },
-      {
-        "toolId": "postman",
         "sourceId": "choco",
         "manager": "choco",
-        "from": "12.41.3",
-        "to": "12.41.7"
+        "from": "3.281.0",
+        "to": "3.282.0"
       },
       {
-        "toolId": "supabase_cli",
+        "toolId": "dbeaver",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
+        "from": "26.3.0",
+        "to": "26.3.1"
+      },
+      {
+        "toolId": "dbeaver",
+        "sourceId": "scoop",
+        "manager": "scoop",
+        "from": "26.3.0",
+        "to": "26.3.1"
+      },
+      {
+        "toolId": "dbeaver",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.151",
-        "to": "4.0.0-next.152"
+        "from": "26.3.0",
+        "to": "26.3.1"
       }
     ],
     "qualityChanges": [
@@ -66,8 +74,8 @@
         "toolId": "blender",
         "sourceId": "winget",
         "manager": "winget",
-        "from": 100,
-        "to": 65
+        "from": 65,
+        "to": 100
       }
     ]
   }
