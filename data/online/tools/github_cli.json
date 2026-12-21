@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T21:34:38.272Z",
+  "generatedAt": "2026-12-21T05:36:07.780Z",
   "status": "partial",
   "tool": {
     "id": "github_cli",
@@ -32,7 +32,7 @@
       "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
       "source": "choco",
       "homepage": "https://cli.github.com/",
-      "lastUpdatedAt": "2026-12-20T21:34:01.342Z"
+      "lastUpdatedAt": "2026-12-21T05:35:10.054Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -104,17 +104,19 @@
         "official": true,
         "priority": 10,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-20T21:34:01.325Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-21T05:35:10.031Z",
+          "errors": [
+            "details: winget exited with 2316632065"
+          ]
         },
         "package": {
           "name": "GitHub CLI",
-          "publisher": "GitHub, Inc.",
+          "publisher": null,
           "author": null,
-          "description": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
-          "license": "MIT",
-          "licenseUrl": "https://github.com/cli/cli/blob/HEAD/LICENSE",
+          "description": null,
+          "license": null,
+          "licenseUrl": null,
           "tags": [
             "github",
             "vcs"
@@ -122,16 +124,16 @@
         },
         "links": {
           "homepage": "https://cli.github.com/",
-          "download": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.msi",
-          "releases": "https://github.com/cli/cli/releases/tag/v2.108.0",
+          "download": "https://cli.github.com/",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
-          "short": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
-          "long": "GitHub CLI (gh) is a command-line tool that brings pull requests, issues, GitHub Actions, and other GitHub features to your terminal, so you can do all your work in one place.",
+          "short": null,
+          "long": null,
           "source": "winget",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-20T21:34:01.325Z"
+          "lastUpdatedAt": "2026-12-21T05:35:10.031Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -462,11 +464,11 @@
             "version": "2.108.0",
             "platform": "windows",
             "architecture": null,
-            "type": "wix",
-            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.msi",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": "1b2c948f86d2735862ba60198e206139b8e1ddfe26e88f14d8278da8495dfa5c",
+            "type": "package-manager",
+            "url": "https://cli.github.com/",
+            "urlType": "download-page",
+            "direct": false,
+            "sha256": null,
             "sizeBytes": null
           }
         ],
@@ -561,11 +563,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "medium",
+          "score": 65,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-20T21:34:01.325Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 1,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -611,7 +613,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-20T21:34:01.341Z",
+          "scannedAt": "2026-12-21T05:35:10.052Z",
           "errors": []
         },
         "package": {
@@ -639,7 +641,7 @@
           "long": "GitHub command-line tool",
           "source": "homebrew",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-20T21:34:01.341Z"
+          "lastUpdatedAt": "2026-12-21T05:35:10.052Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -750,7 +752,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-20T21:34:01.341Z",
+          "lastSuccessfulScanAt": "2026-12-21T05:35:10.052Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -796,7 +798,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-20T21:34:01.341Z",
+          "scannedAt": "2026-12-21T05:35:10.053Z",
           "errors": []
         },
         "package": {
@@ -824,7 +826,7 @@
           "long": "Official GitHub CLI",
           "source": "scoop",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-12-20T21:34:01.341Z"
+          "lastUpdatedAt": "2026-12-21T05:35:10.053Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -934,7 +936,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-20T21:34:01.341Z",
+          "lastSuccessfulScanAt": "2026-12-21T05:35:10.053Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -980,7 +982,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-20T21:34:01.342Z",
+          "scannedAt": "2026-12-21T05:35:10.054Z",
           "errors": []
         },
         "package": {
@@ -1010,7 +1012,7 @@
           "long": "gh is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with git and your code. Usage gh pr [status, list, view, checkout, create] gh issue [status, list, view, create] gh help NOTE : This is an automatically updated package. If you find it is out of date by more than a week, please contact the maintainer(s) and let them know the package is no longer updating correctly.",
           "source": "choco",
           "homepage": "https://cli.github.com/",
-          "lastUpdatedAt": "2026-12-20T21:34:01.342Z"
+          "lastUpdatedAt": "2026-12-21T05:35:10.054Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1421,7 +1423,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-20T21:34:01.342Z",
+          "lastSuccessfulScanAt": "2026-12-21T05:35:10.054Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -1469,7 +1471,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-20T21:34:01.832Z",
+          "scannedAt": "2026-12-21T05:35:10.119Z",
           "errors": []
         },
         "package": {
@@ -1499,7 +1501,7 @@
           "long": "GitHub’s official command line tool",
           "source": "github",
           "homepage": "https://cli.github.com",
-          "lastUpdatedAt": "2026-12-20T21:34:01.832Z"
+          "lastUpdatedAt": "2026-12-21T05:35:10.119Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -2794,7 +2796,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-20T21:34:01.832Z",
+          "lastSuccessfulScanAt": "2026-12-21T05:35:10.119Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
