@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:36:07.780Z",
+  "generatedAt": "2026-12-21T15:12:21.241Z",
   "status": "partial",
   "tool": {
     "id": "jetbrains_toolbox",
@@ -23,11 +23,11 @@
       "docs": null
     },
     "descriptions": {
-      "short": "Open any of your projects in any of the IDEs with one click.",
-      "long": "Open any of your projects in any of the IDEs with one click.",
-      "source": "winget",
+      "short": null,
+      "long": null,
+      "source": "catalog",
       "homepage": "https://www.jetbrains.com/toolbox-app/",
-      "lastUpdatedAt": "2026-12-21T05:35:13.155Z"
+      "lastUpdatedAt": null
     },
     "usage": {
       "primaryUseCases": [
@@ -64,8 +64,8 @@
       "systemCritical": false
     },
     "quality": {
-      "confidence": "high",
-      "score": 100
+      "confidence": "medium",
+      "score": 65
     },
     "sources": [
       {
@@ -78,31 +78,33 @@
         "official": true,
         "priority": 10,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-21T05:35:13.155Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-21T15:11:37.591Z",
+          "errors": [
+            "details: winget exited with 2316632065"
+          ]
         },
         "package": {
           "name": "JetBrains Toolbox",
-          "publisher": "JetBrains",
-          "author": "JetBrains s.r.o.",
-          "description": "Open any of your projects in any of the IDEs with one click.",
-          "license": "Freeware",
-          "licenseUrl": "https://www.jetbrains.com/legal/docs/toolbox/user/",
+          "publisher": null,
+          "author": null,
+          "description": null,
+          "license": null,
+          "licenseUrl": null,
           "tags": []
         },
         "links": {
           "homepage": "https://www.jetbrains.com/toolbox-app/",
-          "download": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.exe",
-          "releases": "https://youtrack.jetbrains.com/release-notes?title=Toolbox+App+3.10.1+Public+Release+Notes&q=in%3A+TBX+Fix+versions%3A+3.10%2C+3.10.1+%23Resolved+-Duplicate+-Answered",
+          "download": "https://www.jetbrains.com/toolbox-app/",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
-          "short": "Open any of your projects in any of the IDEs with one click.",
-          "long": "Open any of your projects in any of the IDEs with one click.",
+          "short": null,
+          "long": null,
           "source": "winget",
           "homepage": "https://www.jetbrains.com/toolbox-app/",
-          "lastUpdatedAt": "2026-12-21T05:35:13.155Z"
+          "lastUpdatedAt": "2026-12-21T15:11:37.591Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -428,11 +430,11 @@
             "version": "3.10.1.0",
             "platform": "windows",
             "architecture": null,
-            "type": "exe",
-            "url": "https://download.jetbrains.com/toolbox/jetbrains-toolbox-3.10.1.90348.exe",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": "2170c2a4568ade483521db4cb89f5f2b0d0c53e01e3317a407b17e4935aa2c94",
+            "type": "package-manager",
+            "url": "https://www.jetbrains.com/toolbox-app/",
+            "urlType": "download-page",
+            "direct": false,
+            "sha256": null,
             "sizeBytes": null
           }
         ],
@@ -527,11 +529,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "medium",
+          "score": 65,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-21T05:35:13.155Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 1,
           "staleAfterDays": 7
         },
         "dependencies": {

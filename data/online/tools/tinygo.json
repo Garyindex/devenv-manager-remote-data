@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:36:07.780Z",
+  "generatedAt": "2026-12-21T15:12:21.241Z",
   "status": "partial",
   "tool": {
     "id": "tinygo",
@@ -29,7 +29,7 @@
       "long": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "source": "github",
       "homepage": "https://tinygo.org",
-      "lastUpdatedAt": "2026-12-21T05:35:26.651Z"
+      "lastUpdatedAt": "2026-12-21T15:11:48.499Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -95,7 +95,7 @@
         "priority": 25,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-21T05:35:26.586Z",
+          "scannedAt": "2026-12-21T15:11:48.460Z",
           "errors": []
         },
         "package": {
@@ -121,7 +121,7 @@
           "long": "A Go compiler for small places",
           "source": "scoop",
           "homepage": "https://tinygo.org",
-          "lastUpdatedAt": "2026-12-21T05:35:26.586Z"
+          "lastUpdatedAt": "2026-12-21T15:11:48.460Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -226,7 +226,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-21T05:35:26.586Z",
+          "lastSuccessfulScanAt": "2026-12-21T15:11:48.460Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -274,7 +274,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-21T05:35:26.651Z",
+          "scannedAt": "2026-12-21T15:11:48.499Z",
           "errors": []
         },
         "package": {
@@ -317,7 +317,7 @@
           "long": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "source": "github",
           "homepage": "https://tinygo.org",
-          "lastUpdatedAt": "2026-12-21T05:35:26.651Z"
+          "lastUpdatedAt": "2026-12-21T15:11:48.499Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -355,9 +355,19 @@
         },
         "versions": [
           {
+            "version": "dev-latest",
+            "channel": "prerelease",
+            "latest": true,
+            "prerelease": true,
+            "lts": null,
+            "releaseDate": "2026-12-21T13:02:57Z",
+            "eolDate": null,
+            "changelogUrl": "https://github.com/tinygo-org/tinygo/releases/tag/dev-latest"
+          },
+          {
             "version": "0.45.0",
             "channel": "stable",
-            "latest": true,
+            "latest": false,
             "prerelease": false,
             "lts": null,
             "releaseDate": "2026-12-01T22:17:10Z",
@@ -643,19 +653,117 @@
             "releaseDate": "2022-04-29T09:11:05Z",
             "eolDate": null,
             "changelogUrl": "https://github.com/tinygo-org/tinygo/releases/tag/v0.23.0"
-          },
-          {
-            "version": "0.22.0",
-            "channel": "stable",
-            "latest": false,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": "2022-01-26T14:12:25Z",
-            "eolDate": null,
-            "changelogUrl": "https://github.com/tinygo-org/tinygo/releases/tag/v0.22.0"
           }
         ],
         "downloads": [
+          {
+            "id": "tinygo-dev.darwin-amd64.tar.gz",
+            "version": "dev-latest",
+            "platform": "macos",
+            "architecture": "x64",
+            "type": "tar.gz",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.darwin-amd64.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 171188823
+          },
+          {
+            "id": "tinygo-dev.darwin-arm64.tar.gz",
+            "version": "dev-latest",
+            "platform": "macos",
+            "architecture": "arm64",
+            "type": "tar.gz",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.darwin-arm64.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 168381559
+          },
+          {
+            "id": "tinygo-dev.linux-amd64.tar.gz",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": "x64",
+            "type": "tar.gz",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.linux-amd64.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 191949105
+          },
+          {
+            "id": "tinygo-dev.linux-arm.tar.gz",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": null,
+            "type": "tar.gz",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.linux-arm.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 183398244
+          },
+          {
+            "id": "tinygo-dev.linux-arm64.tar.gz",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": "arm64",
+            "type": "tar.gz",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.linux-arm64.tar.gz",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 186518874
+          },
+          {
+            "id": "tinygo-dev.windows-amd64.zip",
+            "version": "dev-latest",
+            "platform": "windows",
+            "architecture": "x64",
+            "type": "zip",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo-dev.windows-amd64.zip",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 183989913
+          },
+          {
+            "id": "tinygo_dev_amd64.deb",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": "x64",
+            "type": "deb",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo_dev_amd64.deb",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 192340566
+          },
+          {
+            "id": "tinygo_dev_arm64.deb",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": "arm64",
+            "type": "deb",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo_dev_arm64.deb",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 184095706
+          },
+          {
+            "id": "tinygo_dev_armhf.deb",
+            "version": "dev-latest",
+            "platform": "linux",
+            "architecture": null,
+            "type": "deb",
+            "url": "https://github.com/tinygo-org/tinygo/releases/download/dev-latest/tinygo_dev_armhf.deb",
+            "urlType": "direct-installer",
+            "direct": true,
+            "sha256": null,
+            "sizeBytes": 181021840
+          },
           {
             "id": "tinygo0.45.0.darwin-amd64.tar.gz",
             "version": "0.45.0",
@@ -1507,114 +1615,6 @@
             "direct": true,
             "sha256": null,
             "sizeBytes": 152697986
-          },
-          {
-            "id": "tinygo_0.40.0_armhf.deb",
-            "version": "0.40.0",
-            "platform": "linux",
-            "architecture": null,
-            "type": "deb",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.40.0/tinygo_0.40.0_armhf.deb",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 150010172
-          },
-          {
-            "id": "tinygo0.39.0.darwin-amd64.tar.gz",
-            "version": "0.39.0",
-            "platform": "macos",
-            "architecture": "x64",
-            "type": "tar.gz",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.darwin-amd64.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 138101862
-          },
-          {
-            "id": "tinygo0.39.0.darwin-arm64.tar.gz",
-            "version": "0.39.0",
-            "platform": "macos",
-            "architecture": "arm64",
-            "type": "tar.gz",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.darwin-arm64.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 135269558
-          },
-          {
-            "id": "tinygo0.39.0.linux-amd64.tar.gz",
-            "version": "0.39.0",
-            "platform": "linux",
-            "architecture": "x64",
-            "type": "tar.gz",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.linux-amd64.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 161088265
-          },
-          {
-            "id": "tinygo0.39.0.linux-arm.tar.gz",
-            "version": "0.39.0",
-            "platform": "linux",
-            "architecture": null,
-            "type": "tar.gz",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.linux-arm.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 152324005
-          },
-          {
-            "id": "tinygo0.39.0.linux-arm64.tar.gz",
-            "version": "0.39.0",
-            "platform": "linux",
-            "architecture": "arm64",
-            "type": "tar.gz",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.linux-arm64.tar.gz",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 155462398
-          },
-          {
-            "id": "tinygo0.39.0.windows-amd64.zip",
-            "version": "0.39.0",
-            "platform": "windows",
-            "architecture": "x64",
-            "type": "zip",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo0.39.0.windows-amd64.zip",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 148363840
-          },
-          {
-            "id": "tinygo_0.39.0_amd64.deb",
-            "version": "0.39.0",
-            "platform": "linux",
-            "architecture": "x64",
-            "type": "deb",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo_0.39.0_amd64.deb",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 161442076
-          },
-          {
-            "id": "tinygo_0.39.0_arm64.deb",
-            "version": "0.39.0",
-            "platform": "linux",
-            "architecture": "arm64",
-            "type": "deb",
-            "url": "https://github.com/tinygo-org/tinygo/releases/download/v0.39.0/tinygo_0.39.0_arm64.deb",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": null,
-            "sizeBytes": 153492288
           }
         ],
         "commands": [],
@@ -1622,7 +1622,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-21T05:35:26.651Z",
+          "lastSuccessfulScanAt": "2026-12-21T15:11:48.499Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
