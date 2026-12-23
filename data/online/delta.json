@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:45:25.441Z",
-  "fromGeneratedAt": "2026-12-23T05:58:16.274Z",
-  "toGeneratedAt": "2026-12-23T13:45:25.441Z",
+  "generatedAt": "2026-12-23T22:54:37.089Z",
+  "fromGeneratedAt": "2026-12-23T13:45:25.441Z",
+  "toGeneratedAt": "2026-12-23T22:54:37.089Z",
   "status": "partial",
   "summary": {
     "addedTools": 0,
@@ -10,7 +10,7 @@
     "changedTools": 5,
     "addedSources": 0,
     "removedSources": 0,
-    "versionChanges": 8,
+    "versionChanges": 5,
     "qualityChanges": 0
   },
   "changes": {
@@ -18,9 +18,9 @@
     "removedTools": [],
     "changedTools": [
       "vim",
-      "pulumi",
       "aws_cli",
       "postman",
+      "mongodb_compass",
       "supabase_cli"
     ],
     "addedSources": [],
@@ -28,59 +28,38 @@
     "versionChanges": [
       {
         "toolId": "vim",
-        "sourceId": "choco",
-        "manager": "choco",
+        "sourceId": "homebrew",
+        "manager": "homebrew",
         "from": "9.2.1569",
-        "to": "9.2.1571"
-      },
-      {
-        "toolId": "pulumi",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "3.282.0",
-        "to": "3.283.0"
-      },
-      {
-        "toolId": "pulumi",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "3.282.0",
-        "to": "3.283.0"
+        "to": "9.2.1584"
       },
       {
         "toolId": "aws_cli",
-        "sourceId": "choco",
-        "manager": "choco",
-        "from": "2.44.6",
-        "to": "2.44.7"
-      },
-      {
-        "toolId": "postman",
-        "sourceId": "winget",
-        "manager": "winget",
-        "from": "12.42.2",
-        "to": "12.42.3"
-      },
-      {
-        "toolId": "postman",
         "sourceId": "homebrew",
         "manager": "homebrew",
+        "from": "2.44.7",
+        "to": "2.44.8"
+      },
+      {
+        "toolId": "postman",
+        "sourceId": "choco",
+        "manager": "choco",
         "from": "12.42.2",
         "to": "12.42.3"
       },
       {
-        "toolId": "postman",
-        "sourceId": "scoop",
-        "manager": "scoop",
-        "from": "12.42.2",
-        "to": "12.42.3"
+        "toolId": "mongodb_compass",
+        "sourceId": "winget",
+        "manager": "winget",
+        "from": "1.54.1.0",
+        "to": "1.55.0.0"
       },
       {
         "toolId": "supabase_cli",
         "sourceId": "github",
         "manager": "github",
-        "from": "4.0.0-next.162",
-        "to": "4.0.0-next.164"
+        "from": "4.0.0-next.164",
+        "to": "4.0.0-next.166"
       }
     ],
     "qualityChanges": []
