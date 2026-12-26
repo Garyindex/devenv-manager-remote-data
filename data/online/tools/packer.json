@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:50:33.383Z",
+  "generatedAt": "2026-12-26T12:58:45.688Z",
   "status": "partial",
   "tool": {
     "id": "packer",
@@ -29,7 +29,7 @@
       "long": "Packer is an open source tool for creating identical machine images for multiple platforms from a single source configuration. Packer is lightweight, runs on every major operating system, and is highly performant, creating machine images for multiple platforms in parallel. Packer does not replace configuration management like Chef or Puppet. In fact, when building images, Packer is able to use tools like Chef or Puppet to install software onto the image.",
       "source": "choco",
       "homepage": "http://packer.io/",
-      "lastUpdatedAt": "2026-12-26T05:50:04.302Z"
+      "lastUpdatedAt": "2026-12-26T12:58:28.255Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -97,7 +97,7 @@
         "priority": 10,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-26T05:50:04.201Z",
+          "scannedAt": "2026-12-26T12:58:28.211Z",
           "errors": []
         },
         "package": {
@@ -120,7 +120,7 @@
           "long": null,
           "source": "winget",
           "homepage": "https://developer.hashicorp.com/packer",
-          "lastUpdatedAt": "2026-12-26T05:50:04.201Z"
+          "lastUpdatedAt": "2026-12-26T12:58:28.211Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -548,7 +548,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-26T05:50:04.201Z",
+          "lastSuccessfulScanAt": "2026-12-26T12:58:28.211Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -593,34 +593,34 @@
         "official": true,
         "priority": 25,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-26T05:50:04.246Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-26T12:58:28.253Z",
+          "errors": [
+            "details: ScoopInstaller/Main: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Extras: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Versions: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Java: 404 Not Found: 404: Not Found; ScoopInstaller/Nonportable: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h",
+            "versions: ScoopInstaller/Main: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Extras: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Versions: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h; ScoopInstaller/Java: 404 Not Found: 404: Not Found; ScoopInstaller/Nonportable: 503 Backend.max_conn reached: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </h"
+          ]
         },
         "package": {
           "name": "Packer",
-          "publisher": "ScoopInstaller/Main",
-          "author": "ScoopInstaller/Main",
-          "description": "Automates the creation of any type of virtual machine image.",
-          "license": "MPL-2.0",
+          "publisher": null,
+          "author": null,
+          "description": null,
+          "license": null,
           "licenseUrl": null,
-          "tags": [
-            "scoop",
-            "ScoopInstaller/Main"
-          ]
+          "tags": []
         },
         "links": {
-          "homepage": "https://www.packer.io",
+          "homepage": "https://www.packer.io/",
           "download": "https://www.packer.io/",
           "releases": null,
           "docs": null
         },
         "descriptions": {
-          "short": "Automates the creation of any type of virtual machine image.",
-          "long": "Automates the creation of any type of virtual machine image.",
+          "short": null,
+          "long": null,
           "source": "scoop",
-          "homepage": "https://www.packer.io",
-          "lastUpdatedAt": "2026-12-26T05:50:04.246Z"
+          "homepage": "https://www.packer.io/",
+          "lastUpdatedAt": "2026-12-26T12:58:28.253Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -629,8 +629,7 @@
           "keywords": [
             "packer",
             "Packer",
-            "scoop",
-            "ScoopInstaller/Main"
+            "scoop"
           ],
           "relatedTools": []
         },
@@ -639,28 +638,17 @@
           "upgrade": [],
           "knownIssues": []
         },
-        "versions": [
-          {
-            "version": "1.16.3",
-            "channel": "stable",
-            "latest": true,
-            "prerelease": false,
-            "lts": null,
-            "releaseDate": null,
-            "eolDate": null,
-            "changelogUrl": null
-          }
-        ],
+        "versions": [],
         "downloads": [
           {
             "id": "default",
-            "version": "1.16.3",
+            "version": null,
             "platform": "windows",
             "architecture": null,
             "type": "scoop-manifest",
             "url": "https://www.packer.io/",
-            "urlType": "direct-installer",
-            "direct": true,
+            "urlType": "download-page",
+            "direct": false,
             "sha256": null,
             "sizeBytes": null
           }
@@ -722,11 +710,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "low",
+          "score": 40,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-26T05:50:04.246Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 2,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -771,7 +759,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-26T05:50:04.302Z",
+          "scannedAt": "2026-12-26T12:58:28.255Z",
           "errors": []
         },
         "package": {
@@ -805,7 +793,7 @@
           "long": "Packer is an open source tool for creating identical machine images for multiple platforms from a single source configuration. Packer is lightweight, runs on every major operating system, and is highly performant, creating machine images for multiple platforms in parallel. Packer does not replace configuration management like Chef or Puppet. In fact, when building images, Packer is able to use tools like Chef or Puppet to install software onto the image.",
           "source": "choco",
           "homepage": "http://packer.io/",
-          "lastUpdatedAt": "2026-12-26T05:50:04.302Z"
+          "lastUpdatedAt": "2026-12-26T12:58:28.255Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1216,7 +1204,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-26T05:50:04.302Z",
+          "lastSuccessfulScanAt": "2026-12-26T12:58:28.255Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -1264,7 +1252,7 @@
         "priority": 40,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-26T05:50:04.473Z",
+          "scannedAt": "2026-12-26T12:58:28.270Z",
           "errors": []
         },
         "package": {
@@ -1287,7 +1275,7 @@
           "long": "Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.",
           "source": "github",
           "homepage": "https://developer.hashicorp.com/packer",
-          "lastUpdatedAt": "2026-12-26T05:50:04.473Z"
+          "lastUpdatedAt": "2026-12-26T12:58:28.270Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -2490,7 +2478,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-26T05:50:04.473Z",
+          "lastSuccessfulScanAt": "2026-12-26T12:58:28.270Z",
           "failureCount": 0,
           "staleAfterDays": 3
         },
