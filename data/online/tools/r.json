@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:29:47.467Z",
+  "generatedAt": "2026-12-31T06:15:50.854Z",
   "status": "partial",
   "tool": {
     "id": "r",
@@ -29,7 +29,7 @@
       "long": "Introduction to R R is a language and environment for statistical computing and graphics. It is a GNU project which is similar to the S language and environment which was developed at Bell Laboratories (formerly AT&T, now Lucent Technologies) by John Chambers and colleagues. R can be considered as a different implementation of S. There are some important differences, but much code written for S runs unaltered under R. R provides a wide variety of statistical (linear and nonlinear modelling, classical statistical tests, time-series analysis, classification, clustering, …) and graphical techniques, and is highly extensible. The S language is often the vehicle of choice for research in statistical methodology, and R provides an Open Source route to participation in that activity. One of R’s strengths is the ease with which well-designed publication-quality plots can be produced, including mathematical symbols and formulae where needed. Great care has been taken over the defaults for the minor design choices in graphics, but the user retains full control. R is available as Free Software under the terms of the Free Software Foundation’s GNU General Public License in source code form....",
       "source": "choco",
       "homepage": "http://www.r-project.org/",
-      "lastUpdatedAt": "2026-12-30T19:29:35.446Z"
+      "lastUpdatedAt": "2026-12-31T06:15:43.956Z"
     },
     "usage": {
       "primaryUseCases": [
@@ -95,31 +95,33 @@
         "official": true,
         "priority": 10,
         "scan": {
-          "status": "ok",
-          "scannedAt": "2026-12-30T19:29:34.181Z",
-          "errors": []
+          "status": "partial",
+          "scannedAt": "2026-12-31T06:15:43.803Z",
+          "errors": [
+            "details: winget exited with 2316632065"
+          ]
         },
         "package": {
           "name": "R",
-          "publisher": "R Core Team",
+          "publisher": null,
           "author": null,
           "description": null,
-          "license": "GPL-2.0-or-later",
-          "licenseUrl": "https://www.r-project.org/Licenses",
+          "license": null,
+          "licenseUrl": null,
           "tags": []
         },
         "links": {
-          "homepage": "https://cloud.r-project.org",
-          "download": "https://cloud.r-project.org/bin/windows/base/old/4.6.2/R-4.6.2-win.exe",
-          "releases": "https://cloud.r-project.org/bin/windows/base/old/4.6.2/NEWS.R-4.6.2.html",
+          "homepage": "https://www.r-project.org/",
+          "download": "https://www.r-project.org/",
+          "releases": null,
           "docs": null
         },
         "descriptions": {
           "short": null,
           "long": null,
           "source": "winget",
-          "homepage": "https://cloud.r-project.org",
-          "lastUpdatedAt": "2026-12-30T19:29:34.181Z"
+          "homepage": "https://www.r-project.org/",
+          "lastUpdatedAt": "2026-12-31T06:15:43.803Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -405,11 +407,11 @@
             "version": "4.6.2",
             "platform": "windows",
             "architecture": null,
-            "type": "inno",
-            "url": "https://cloud.r-project.org/bin/windows/base/old/4.6.2/R-4.6.2-win.exe",
-            "urlType": "direct-installer",
-            "direct": true,
-            "sha256": "b0b0053baa1963b6d8a28c9642d50107ef9ce2f41c8b9a90e952846c8918b38a",
+            "type": "package-manager",
+            "url": "https://www.r-project.org/",
+            "urlType": "download-page",
+            "direct": false,
+            "sha256": null,
             "sizeBytes": null
           }
         ],
@@ -504,11 +506,11 @@
           }
         ],
         "quality": {
-          "confidence": "high",
-          "score": 100,
+          "confidence": "medium",
+          "score": 65,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-30T19:29:34.181Z",
-          "failureCount": 0,
+          "lastSuccessfulScanAt": null,
+          "failureCount": 1,
           "staleAfterDays": 7
         },
         "dependencies": {
@@ -554,7 +556,7 @@
         "priority": 20,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-30T19:29:35.429Z",
+          "scannedAt": "2026-12-31T06:15:43.857Z",
           "errors": []
         },
         "package": {
@@ -580,7 +582,7 @@
           "long": "Software environment for statistical computing",
           "source": "homebrew",
           "homepage": "https://www.r-project.org/",
-          "lastUpdatedAt": "2026-12-30T19:29:35.429Z"
+          "lastUpdatedAt": "2026-12-31T06:15:43.857Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -686,7 +688,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-30T19:29:35.429Z",
+          "lastSuccessfulScanAt": "2026-12-31T06:15:43.857Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
@@ -732,7 +734,7 @@
         "priority": 30,
         "scan": {
           "status": "ok",
-          "scannedAt": "2026-12-30T19:29:35.446Z",
+          "scannedAt": "2026-12-31T06:15:43.956Z",
           "errors": []
         },
         "package": {
@@ -771,7 +773,7 @@
           "long": "Introduction to R R is a language and environment for statistical computing and graphics. It is a GNU project which is similar to the S language and environment which was developed at Bell Laboratories (formerly AT&T, now Lucent Technologies) by John Chambers and colleagues. R can be considered as a different implementation of S. There are some important differences, but much code written for S runs unaltered under R. R provides a wide variety of statistical (linear and nonlinear modelling, classical statistical tests, time-series analysis, classification, clustering, …) and graphical techniques, and is highly extensible. The S language is often the vehicle of choice for research in statistical methodology, and R provides an Open Source route to participation in that activity. One of R’s strengths is the ease with which well-designed publication-quality plots can be produced, including mathematical symbols and formulae where needed. Great care has been taken over the defaults for the minor design choices in graphics, but the user retains full control. R is available as Free Software under the terms of the Free Software Foundation’s GNU General Public License in source code form....",
           "source": "choco",
           "homepage": "http://www.r-project.org/",
-          "lastUpdatedAt": "2026-12-30T19:29:35.446Z"
+          "lastUpdatedAt": "2026-12-31T06:15:43.956Z"
         },
         "usage": {
           "primaryUseCases": [
@@ -1187,7 +1189,7 @@
           "confidence": "high",
           "score": 100,
           "official": true,
-          "lastSuccessfulScanAt": "2026-12-30T19:29:35.446Z",
+          "lastSuccessfulScanAt": "2026-12-31T06:15:43.956Z",
           "failureCount": 0,
           "staleAfterDays": 7
         },
